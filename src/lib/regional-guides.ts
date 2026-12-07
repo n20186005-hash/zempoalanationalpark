@@ -34,6 +34,12 @@ const transport: Record<string, Record<Lang, string>> = {
   Jantetelco: translated('Desde Cuautla sigue la federal 160 hacia Izúcar de Matamoros. Toma el desvío de Hueyapan–Axochiapan y continúa por Santa Clara Montefalco hasta el poblado de Chalcatzingo.', 'From Cuautla follow Federal Highway 160 towards Izúcar de Matamoros. Take the Hueyapan–Axochiapan turn-off and continue via Santa Clara Montefalco to Chalcatzingo village.', '从夸乌特拉沿 160 号联邦公路往伊苏卡尔德马塔莫罗斯方向，在 Hueyapan–Axochiapan 转口离开主路，经圣克拉拉蒙特法尔科到查尔卡钦戈村。'),
 };
 
+const schedules: Record<string, string> = {
+  'museo-ciudad-cuernavaca': 'https://cuernavaca.gob.mx/?p=61030',
+  'museo-arte-indigena-contemporaneo': 'https://www.uaem.mx/sites/default/files/guia-2025-2026-20-comppdfhjFokQadC4.pdf#page=59',
+  'hurricane-harbor-oaxtepec': 'https://www.sixflags.com/hurricaneharborox/park-hours',
+};
+
 const hours: Record<string, Record<Lang, string>> = {
   'centro-cultural-teopanzolco': translated('Campus de martes a domingo, 08:00–18:00. Funciones según cartelera.', 'Campus Tuesday–Sunday, 08:00–18:00. Performances follow the programme.', '园区周二至周日 08:00–18:00，演出按场次安排。'),
   'museo-juan-soriano': translated('De martes a domingo, 10:00–18:00 según el Atlas Turístico.', 'Tuesday–Sunday, 10:00–18:00, according to the tourism atlas.', '据州旅游图册，周二至周日 10:00–18:00 开放。'),
@@ -43,6 +49,11 @@ const hours: Record<string, Record<Lang, string>> = {
   'jardin-etnobotanico': translated('Todos los días, 09:00–16:00 según el INAH.', 'Daily 09:00–16:00, according to INAH.', '据 INAH，每日 09:00–16:00。'),
   'zona-arqueologica-malinalco': translated('De martes a domingo, 10:00–17:00 según el INAH.', 'Tuesday–Sunday, 10:00–17:00, according to INAH.', '据 INAH，周二至周日 10:00–17:00。'),
   'museo-luis-mario-schneider': translated('De martes a domingo, 10:00–18:00 según la UAEMéx.', 'Tuesday–Sunday, 10:00–18:00, according to UAEMéx.', '据墨西哥州自治大学，周二至周日 10:00–18:00。'),
+  'museo-ciudad-cuernavaca': translated('Cartelera municipal: martes a viernes, 10:00–17:00; sábados y domingos, 10:00–15:00.', 'City programme: Tuesday–Friday 10:00–17:00 and Saturday–Sunday 10:00–15:00.', '据市政府活动日程，周二至周五 10:00–17:00，周六、周日 10:00–15:00。'),
+  'museo-arte-indigena-contemporaneo': translated('La guía universitaria indica atención de 10:00 a 17:00. Consulta el día de visita en la cartelera del museo, teléfono 777 310 5700.', 'The university guide lists 10:00–17:00. Check your date with the museum on 777 310 5700.', '据大学指南，接待时段为 10:00–17:00。出发日请查馆方日程或致电 777 310 5700。'),
+  'exconvento-santiago-ocuituco': translated('Atlas Turístico de Morelos: 10:00–15:30, excepto martes. El acceso al templo sigue la programación parroquial.', 'Morelos Tourism Atlas: 10:00–15:30 except Tuesdays. Church access follows the parish schedule.', '据州旅游图册，周二关闭，其余日期 10:00–15:30。教堂内部按堂区安排开放。'),
+  'quetzalcoatl-temachitiani': translated('El Atlas Turístico publica atención de 10:00–22:00. Los talleres y recorridos se organizan por reserva.', 'The Tourism Atlas lists service hours of 10:00–22:00. Workshops and walks are arranged by booking.', '据州旅游图册，接待时段为 10:00–22:00。工坊和步行活动按预约安排。'),
+  'hurricane-harbor-oaxtepec': translated('Six Flags publica los días y horas de operación por fecha en su calendario.', 'Six Flags publishes opening days and hours by date on its calendar.', '六旗在开园日历中按日期公布开放日与营业时间。'),
   'mercado-municipal-tepoztlan': translated('Todos los días, 08:00–18:00 según el Atlas Turístico. Cada puesto lleva su horario.', 'The tourism atlas lists 08:00–18:00 daily. Individual stalls set their hours.', '州旅游图册列出每日 08:00–18:00，各摊位营业时间自定。'),
 };
 const fees: Record<string, Record<Lang, string>> = {
@@ -50,6 +61,9 @@ const fees: Record<string, Record<Lang, string>> = {
   chalcatzingo: translated('El INAH publica tarifa general de 145 MXN; 80 MXN para nacionales y residentes en México.', 'INAH lists general admission at MXN 145 and MXN 80 for Mexican nationals and residents.', 'INAH 公布的普通门票为 145 墨西哥比索，墨西哥公民及居民为 80 比索。'),
   'xochicalco': translated('Tarifa general publicada por el INAH: 210 MXN. Revisa descuentos en la ficha del sitio.', 'INAH lists general admission at MXN 210. Check the site listing for concessions.', 'INAH 公布的普通门票为 210 墨西哥比索。优惠条件见遗址页面。'),
   'zona-arqueologica-malinalco': translated('El INAH publica tarifa general de 155 MXN; 85 MXN para nacionales y residentes en México.', 'INAH lists general admission at MXN 155 and MXN 85 for Mexican nationals and residents.', 'INAH 公布的普通门票为 155 墨西哥比索，墨西哥公民及居民为 85 比索。'),
+  'dilao-campo-escultorico': translated('El Atlas Turístico publica 100 MXN por adulto. Consulta el precio de la actividad si contratas un recorrido guiado.', 'The Tourism Atlas lists MXN 100 per adult. Ask about the activity price when booking a guided tour.', '州旅游图册列出的成人票为 100 墨西哥比索。预约导览时另问活动票价。'),
+  'balneario-santa-isabel': translated('El Atlas Turístico publica 180 MXN por adulto. Consulta directamente el precio infantil y las actividades adicionales.', 'The Tourism Atlas lists MXN 180 per adult. Ask the park about child admission and optional activities.', '州旅游图册列出的成人票为 180 墨西哥比索。儿童及附加活动价格请向园方查询。'),
+  'mercado-municipal-tepoztlan': translated('El acceso a los pasillos es gratuito. Cada puesto cobra sus productos y comidas.', 'The market aisles are free to enter. Individual stalls charge for food and goods.', '逛市场无需购票，餐饮和商品由各摊位分别收费。'),
   'museo-arte-indigena-contemporaneo': translated('Consulta el importe y las jornadas de acceso gratuito del museo.', 'Check the museum’s admission price and free-entry days.', '向馆方查询票价和免费开放日。'),
 };
 
@@ -110,6 +124,8 @@ export const REGIONAL_GUIDES = records.map((record) => {
   };
   return {
     place,
+    group: record.group,
+    isHistoricCentre: record.group === 'town',
     coordinates: record.coordinates,
     extraPhoto: record.extraPhoto && {
       src: `/nearby/${record.slug}-visit.webp`,
@@ -126,7 +142,7 @@ export const REGIONAL_GUIDES = records.map((record) => {
       fee: translated(es.fee, en.fee, zh.fee),
       arrival: translated(es.arrival, en.arrival, zh.arrival),
       duration: translated(es.duration, en.duration, zh.duration),
-      reference: record.source,
+      reference: schedules[record.slug] || record.source,
     },
   };
 });

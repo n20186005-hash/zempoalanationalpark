@@ -5,8 +5,9 @@ import { SITE_URL } from '@/lib/site';
 import { TOPIC_KEYS } from '@/lib/topic-seo';
 import { getAttractionExtra } from '@/lib/attraction-extra';
 import { getAttractionVisit } from '@/lib/attraction-visit';
+import type { VisitNotes } from '@/lib/nearby-visit-details';
 
-export default function TopicPage({ topic }: { topic: string }) {
+export default function TopicPage({ topic, notes }: { topic: string; notes?: VisitNotes }) {
   const locale = useLocale();
   const t = useTranslations('topics');
   const messages = useMessages() as any;
@@ -16,7 +17,7 @@ export default function TopicPage({ topic }: { topic: string }) {
   const visit = getAttractionVisit(locale, topic);
 
   const sections: Array<{ heading: string; body: string }> = data.sections || [];
-  const faq: Array<{ q: string; a: string }> = data.faq || [];
+  const faq: Array<{ q: string; a: string }> = [...(data.faq || []), ...(notes?.faq || [])];
   const others = TOPIC_KEYS.filter((k) => k !== topic);
   const labels = {
     es: { info: 'Información básica', place: 'Lugar', access: 'Acceso y transporte', manager: 'Administración', rating: 'Opiniones del parque', reference: 'Referencia de Google Maps · octubre de 2026', source: 'Información de CONANP', map: 'Ver ubicación en Google Maps' },
@@ -155,7 +156,7 @@ export default function TopicPage({ topic }: { topic: string }) {
             <section><h2 className="font-display text-2xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>{visit.hoursTitle}</h2><p className="leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{visit.hours}</p></section>
             <section><h2 className="font-display text-2xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>{visit.feeTitle}</h2><p className="leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{visit.fee}</p></section>
             <section><h2 className="font-display text-2xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>{visit.transportTitle}</h2><ul className="list-disc pl-5 space-y-3 leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{visit.transport.map((item, i) => <li key={i}>{item}</li>)}</ul></section>
-            <section><h2 className="font-display text-2xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>{visit.featureTitle}</h2><p className="leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{visit.featureText}</p></section>
+            <section><h2 className="font-display text-2xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>{visit.featureTitle}</h2><p className="leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{visit.featureText}</p>{notes && <p className="mt-3 leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{notes.experience}</p>}</section>
           </div>}
 
           <div className="space-y-10 mb-14">
@@ -182,7 +183,7 @@ export default function TopicPage({ topic }: { topic: string }) {
           </div>}
 
           {visit && <div className="space-y-10 mb-12">
-            <section><h2 className="font-display text-2xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>{visit.stayTitle}</h2><p className="leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{visit.stay}</p></section>
+            <section><h2 className="font-display text-2xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>{visit.stayTitle}</h2><p className="leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{notes?.stay || visit.stay}</p></section>
             <section><h2 className="font-display text-2xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>{visit.reviewsTitle}</h2><p className="leading-relaxed mb-3" style={{ color: 'var(--text-secondary)' }}>{visit.reviewsText}</p><p className="text-sm" style={{ color: 'var(--text-muted)' }}>{ratingSnapshot ?? null}</p><a className="underline text-sm" href={data.mapUrl || parkMap} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)' }}>Google Maps</a></section>
             <section className="rounded-2xl p-6" style={{ background: 'var(--bg-tertiary)', border: '1px solid var(--border-color)' }}><h2 className="font-display text-2xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>{visit.directionsTitle}</h2><p className="mb-4" style={{ color: 'var(--text-secondary)' }}>{visit.address}</p><a className="underline font-semibold" href={data.mapUrl || parkMap} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)' }}>{data.mapLabel || labels.map}</a></section>
           </div>}

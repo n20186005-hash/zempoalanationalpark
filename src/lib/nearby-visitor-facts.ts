@@ -42,7 +42,7 @@ export const NEARBY_VISITOR_FACTS: Record<string, Fact> = {
   'catedral-cuernavaca': {
     category: tr('Catedral católica y antiguo conjunto franciscano', 'Active Catholic cathedral and former Franciscan complex', '仍在使用的天主教大教堂与方济各会建筑群'),
     hours: tr('Templo activo: el acceso turístico puede variar con misas, celebraciones y mantenimiento; comprobar con la diócesis.', 'Active church: visitor access may change for services, ceremonies or maintenance; check with the diocese.', '现役宗教场所：弥撒、庆典及维护会影响参观时间，请以教区安排为准。'),
-    fee: tr('No se publica una tarifa general confirmada para entrar al templo; museos o actividades anexas pueden cobrar por separado.', 'No confirmed general ticket price is published for entry to the church; adjoining museums or activities may charge separately.', '教堂入内未查到可靠的统一门票价；相邻博物馆与特别活动可能另收费。'),
+    fee: tr('El paseo por el atrio público es gratuito. El Museo de Arte Sacro anuncia su entrada por separado.', 'The public atrium is free to visit. The Museum of Sacred Art lists a separate admission price.', '公共前庭免费。大教堂旁的圣艺术博物馆另行售票。'),
     arrival: tr('Miguel Hidalgo 17, centro histórico; a pie desde Jardín Borda o el zócalo. Respeta los accesos destinados al culto.', 'Miguel Hidalgo 17 in the historic centre; walk from Jardín Borda or the main square. Respect worship entrances.', '老城 Miguel Hidalgo 17 号；可从 Jardín Borda 或中央广场步行抵达，注意礼拜活动入口。'),
     duration: tr('Entre 20 y 45 minutos para el atrio y las áreas abiertas.', 'Allow 20–45 minutes for the atrium and accessible areas.', '庭院与开放区域可安排 20–45 分钟。'), reference: 'https://visitmexico.com/es/destino/2333/convento-de-la-asuncion'
   },
@@ -55,10 +55,10 @@ export const NEARBY_VISITOR_FACTS: Record<string, Fact> = {
   },
   'museo-arte-popular-morelos': {
     category: tr('Museo de artes populares de Morelos', 'Morelos folk-art museum', '莫雷洛斯民间艺术博物馆'),
-    hours: tr('Consultar la programación actual del MMAPO; las exposiciones y horarios pueden cambiar.', 'Check MMAPO’s current programme; exhibitions and visiting hours may change.', '展览与开放时间可能变化，须核对 MMAPO 当期安排。'),
-    fee: tr('Las exposiciones publicadas incluyen actividades gratuitas, pero no se ha corroborado una tarifa única para todas las visitas.', 'Some listed exhibitions are free; no single admission rate for all visits has been verified.', '部分公开展览免费，但未核实所有参观项目的统一票价。'),
+    hours: tr('Martes a domingo desde las 10:00. El mapa municipal indica cierre a las 17:00; revisa la cartelera de la exposición si vas al final del día.', 'Tuesday–Sunday from 10:00. The municipal map lists closing at 17:00; check the exhibition listing for a late visit.', '周二至周日 10:00 开门，市旅游图列出的闭馆时间是 17:00。下午较晚到馆可先查具体展览日程。'),
+    fee: tr('Las exposiciones de la cartelera cultural tienen entrada libre.', 'The exhibitions on the public cultural calendar are free to visit.', '文化活动日历所列展览免费入场。'),
     arrival: tr('Hidalgo 239, centro de Cuernavaca, dentro del circuito cultural a pie próximo a la catedral.', 'Hidalgo 239 in central Cuernavaca, on the walkable cultural circuit near the cathedral.', '位于 Cuernavaca 老城 Hidalgo 239 号，可纳入大教堂周边文化步行线路。'),
-    duration: tr('Deja 30–60 minutos según las exposiciones disponibles.', 'Allow 30–60 minutes depending on current exhibitions.', '依据当期展览建议 30–60 分钟。'), reference: 'https://mexicoescultura.com/index.php/recinto/66898/museo-morelense-de-arte-popular-mmapo.html'
+    duration: tr('Deja 30–60 minutos según las exposiciones disponibles.', 'Allow 30–60 minutes depending on current exhibitions.', '依据当期展览建议 30–60 分钟。'), reference: 'https://mexicoescultura.com/recinto/66898/museo-morelense-de-arte-popular-mmapo-.html'
   },
   'parque-ecologico-chapultepec': {
     category: tr('Parque estatal urbano de barranca y naturaleza', 'State urban ravine and nature park', '州立城市峡谷生态公园'),

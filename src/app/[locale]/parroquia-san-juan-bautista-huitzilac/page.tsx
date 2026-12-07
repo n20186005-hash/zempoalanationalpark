@@ -2,6 +2,8 @@ import { setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
 import TopicPage from '@/components/TopicPage';
 import { topicMetadata } from '@/lib/topic-seo';
+import { NEARBY_VISIT_NOTES } from '@/lib/nearby-visit-details';
+import type { Locale } from '@/i18n/routing';
 
 const TOPIC = 'parroquia-san-juan-bautista-huitzilac';
 
@@ -15,5 +17,5 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  return <TopicPage topic={TOPIC} />;
+  return <TopicPage topic={TOPIC} notes={NEARBY_VISIT_NOTES[TOPIC]?.[locale as Locale]} />;
 }
