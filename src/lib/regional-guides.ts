@@ -23,6 +23,7 @@ const managers: Record<string, Record<Lang, string>> = {
   community: translated('Comunidad indígena de Amatlán de Quetzalcóatl', 'Indigenous community of Amatlán de Quetzalcóatl', '阿马特兰原住民社区'),
   'museo-arte-indigena-contemporaneo': translated('Universidad Autónoma del Estado de Morelos (UAEM)', 'Autonomous University of the State of Morelos (UAEM)', '莫雷洛斯州自治大学（UAEM）'),
   'centro-cultural-teopanzolco': translated('Centro Cultural Teopanzolco / Gobierno de Morelos', 'Teopanzolco Cultural Centre / Government of Morelos', '特奥潘索尔科文化中心／莫雷洛斯州政府'),
+  'centro-cultural-pedro-lopez-elias': translated('Fundación Pedro López Elías, A.C.', 'Pedro López Elías Foundation', '佩德罗·洛佩斯·埃利亚斯基金会'),
   'hurricane-harbor-oaxtepec': translated('Six Flags México', 'Six Flags Mexico', '墨西哥六旗乐园'),
 };
 
@@ -67,6 +68,7 @@ export const REGIONAL_GUIDES = records.map((record) => {
     return {
       text: { title: d.title, subtitle: d.subtitle, overview: d.history, highlights: d.details, walk: d.route[0] + '.', photo: d.photo, advice: d.advice },
       editorial: {
+        about: d.about,
         route: d.route,
         faq: [
           { q: t.qTime, a: duration },
@@ -74,6 +76,7 @@ export const REGIONAL_GUIDES = records.map((record) => {
           { q: t.qAdmission, a: fee },
           { q: t.qPhoto, a: d.photo },
           { q: t.qVisit, a: d.advice },
+          d.faq,
         ],
       },
       manager,
@@ -95,7 +98,7 @@ export const REGIONAL_GUIDES = records.map((record) => {
     city: record.city,
     address: record.address,
     name: es.text.title,
-    map: `${es.text.title}, ${record.address}`,
+    map: `${record.mapName}, ${record.address}`,
     image: `/nearby/${record.slug}.webp`,
     imageSource: record.imageSource,
     source: record.source,
@@ -107,6 +110,12 @@ export const REGIONAL_GUIDES = records.map((record) => {
   };
   return {
     place,
+    coordinates: record.coordinates,
+    extraPhoto: record.extraPhoto && {
+      src: `/nearby/${record.slug}-visit.webp`,
+      source: record.extraPhoto.asset,
+      caption: record.extraPhoto.caption,
+    },
     editorial: translated(es.editorial, en.editorial, zh.editorial),
     management: translated(es.manager, en.manager, zh.manager),
     stay: translated(es.stay, en.stay, zh.stay),

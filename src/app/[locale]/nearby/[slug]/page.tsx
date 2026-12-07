@@ -48,9 +48,16 @@ export default async function NearbyPlacePage({ params }: { params: Promise<{ lo
   const editorial = (regional?.editorial || NEARBY_EDITORIAL[slug])?.[l];
   const facts = regional?.facts || NEARBY_VISITOR_FACTS[slug];
   const nearbyLinks = NEARBY_PLACES.filter((candidate) => candidate.slug !== slug && candidate.city === place.city).slice(0, 4);
-  const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.map)}`;
+  const mapsSearch = 'https://www.google.com/maps/search/?api=1&query=';
+  const reviewUrl = mapsSearch + encodeURIComponent(place.map);
+  const mapUrl = regional?.coordinates ? mapsSearch + encodeURIComponent(regional.coordinates) : reviewUrl;
   const address = slug === 'palacio-de-cortes' && l !== 'es' ? place.address.replace(' (entrada por Jardín Juárez)', l === 'en' ? ' (entrance via Jardín Juárez)' : '（从 Jardín Juárez 进入）') : place.address;
   const management = regional?.management[l] || managementNames[slug]?.[l] || place.manager;
+  const about = {
+    es: { title: `Acerca de ${d.title}`, manager: `Gestión del lugar: ${management}.`, listing: 'Buscar por nombre en Google Maps' },
+    en: { title: `About ${d.title}`, manager: `Site management: ${management}.`, listing: 'Find this place by name in Google Maps' },
+    zh: { title: `关于${d.title}`, manager: `这里由${management}负责管理。`, listing: '按景点名称在 Google Maps 搜索' },
+  }[l];
   const region = regional?.region[l] || 'Morelos';
   const cards = [[t.type, facts?.category[l] || d.title], [t.address, address], [t.location, `${place.city}, ${region}`], [t.duration, facts?.duration[l] || d.walk], [t.access, facts?.arrival[l] || d.walk], [t.manager, management]];
   const opening = facts?.hours[l] || place.access;
@@ -63,13 +70,21 @@ export default async function NearbyPlacePage({ params }: { params: Promise<{ lo
       <nav className="mb-8 text-sm" style={{ color: 'var(--text-muted)' }}><a href={`/${locale}`} className="underline">{t.home}</a> / <a href={`/${locale}#nearby-attractions`} className="underline">{t.nearby}</a> / {d.title}</nav>
       <h1 className="font-display text-4xl sm:text-5xl font-bold mb-3" style={{ color: 'var(--text-primary)' }}>{d.title}</h1>
       <p className="text-lg mb-5" style={{ color: 'var(--text-secondary)' }}>{d.subtitle}</p>
-      <div className="flex flex-wrap gap-3 mb-9 text-sm"><span className="rounded-full px-4 py-3" style={{ background: 'var(--bg-tertiary)', color: 'var(--text-primary)' }}>{place.city}, {region}</span><span className="rounded-full px-4 py-3" style={{ background: 'var(--bg-tertiary)', color: 'var(--text-primary)' }}>{opening}</span><a className="rounded-full px-4 py-3 underline" style={{ background: 'var(--bg-tertiary)', color: 'var(--text-primary)' }} href={mapUrl} target="_blank" rel="noopener noreferrer">{t.rating}</a><a className="rounded-full px-4 py-3 text-white font-semibold" style={{ background: 'var(--accent)' }} target="_blank" rel="noopener noreferrer" href={mapUrl}>{t.map}</a></div>
+      <div className="flex flex-wrap gap-3 mb-9 text-sm"><span className="rounded-full px-4 py-3" style={{ background: 'var(--bg-tertiary)', color: 'var(--text-primary)' }}>{place.city}, {region}</span><span className="rounded-full px-4 py-3" style={{ background: 'var(--bg-tertiary)', color: 'var(--text-primary)' }}>{opening}</span><a className="rounded-full px-4 py-3 underline" style={{ background: 'var(--bg-tertiary)', color: 'var(--text-primary)' }} href={reviewUrl} target="_blank" rel="noopener noreferrer">{t.rating}</a><a className="rounded-full px-4 py-3 text-white font-semibold" style={{ background: 'var(--accent)' }} target="_blank" rel="noopener noreferrer" href={mapUrl}>{t.map}</a></div>
       <figure className="rounded-2xl overflow-hidden mb-10" style={{ border: '1px solid var(--border-color)' }}><img src={place.image} alt={d.title} className="w-full max-h-[460px] object-cover" /><figcaption className="text-xs p-3" style={{ color: 'var(--text-muted)' }}>{d.title} · <a className="underline" href={place.imageSource} rel="noopener noreferrer" target="_blank">{t.source}</a></figcaption></figure>
+      {regional && (
+        <section aria-labelledby="about-attraction" className="rounded-2xl p-6 mb-10" style={{ background: 'var(--bg-tertiary)', border: '1px solid var(--border-color)' }}>
+          <h2 id="about-attraction" className="font-display text-2xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>{about.title}</h2>
+          <p className="font-semibold mb-3">{about.manager}</p>
+          <p className="leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{regional.editorial[l].about}</p>
+          <a className="underline text-sm mt-3 inline-block" href={place.source} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)' }}>{t.source}</a>
+        </section>
+      )}
       <Section title={regional ? t.history : t.explore}><p>{d.overview}</p></Section>
-      <p className="mb-8 text-sm" style={{ color: 'var(--text-secondary)' }}>{t.manager} · {management}</p>
-      <Section title={t.tips}><p>{d.walk}</p><p className="mt-3">{facts?.duration[l]}</p></Section>
+
+      <Section title={t.tips}><p>{regional ? d.advice : d.walk}</p><p className="mt-3">{facts?.duration[l]}</p></Section>
       <Section title={regional ? t.detail : t.feature}><p>{d.highlights}</p></Section>
-      <section className="rounded-2xl p-6 mb-10" style={{ background: 'var(--bg-tertiary)', border: '1px solid var(--border-color)' }}><h2 className="font-display text-2xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>{t.manager}</h2><p className="leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{regional ? d.highlights : NEARBY_EDITORIAL[slug]?.[l].about || d.overview}</p><p className="mt-3 text-sm font-semibold" style={{ color: 'var(--text-primary)' }}>{management}</p></section>
+      {!regional && (<section className="rounded-2xl p-6 mb-10" style={{ background: 'var(--bg-tertiary)', border: '1px solid var(--border-color)' }}><h2 className="font-display text-2xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>{t.manager}</h2><p className="leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{NEARBY_EDITORIAL[slug]?.[l].about || d.overview}</p><p className="mt-3 text-sm font-semibold" style={{ color: 'var(--text-primary)' }}>{management}</p></section>)}
       <section className="mb-11"><h2 className="font-display text-2xl font-semibold mb-5" style={{ color: 'var(--text-primary)' }}>{t.info}</h2><dl className="grid sm:grid-cols-2 gap-4">{cards.map(([key,value]) => <div key={key} className="rounded-xl p-4" style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}><dt className="font-semibold mb-2">{key}</dt><dd className="text-sm leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{value}</dd></div>)}</dl></section>
       <Section title={t.open}><p>{opening}</p><a className="underline text-sm mt-3 inline-block" href={facts?.reference || place.source} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)' }}>{t.official}</a></Section>
       <Section title={t.fee}><p>{facts?.fee[l] || place.admission}</p></Section>
@@ -78,13 +93,19 @@ export default async function NearbyPlacePage({ params }: { params: Promise<{ lo
         <section><h2 className="font-display text-2xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>{t.history}</h2><p className="leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{NEARBY_EDITORIAL[slug]?.[l].history}</p></section>
         <section><h2 className="font-display text-2xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>{t.detail}</h2><p className="leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{NEARBY_EDITORIAL[slug]?.[l].details}</p></section>
       </div>}
-      <Section title={t.walk}><p>{d.walk}</p></Section>
+      {!regional && <Section title={t.walk}><p>{d.walk}</p></Section>}
       {editorial && <><section className="mb-11"><h2 className="font-display text-2xl font-semibold mb-4" style={{ color: 'var(--text-primary)' }}>{t.route}</h2><ol className="space-y-4">{editorial.route.map((step,i)=><li key={i} className="flex gap-3 leading-relaxed" style={{ color: 'var(--text-secondary)' }}><span className="shrink-0 font-semibold" style={{ color: 'var(--accent)' }}>{i+1}.</span><span>{step}</span></li>)}</ol></section><section className="mb-12"><h2 className="font-display text-2xl font-semibold mb-5" style={{ color: 'var(--text-primary)' }}>{t.faq}</h2><div className="space-y-3">{editorial.faq.map((item,i)=><div key={i} className="rounded-xl p-5" style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}><h3 className="font-semibold mb-2">{item.q}</h3><p className="text-sm leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{item.a}</p></div>)}</div></section></>}
-      <Section title={t.advice}><p>{d.advice}</p><p className="mt-3 text-sm">{t.regional}</p></Section>
+      <Section title={t.advice}>{!regional && <p>{d.advice}</p>}<p className="text-sm">{t.regional}</p></Section>
       <Section title={t.photo}><p>{d.photo}</p></Section>
+      {regional?.extraPhoto && (
+        <figure className="rounded-2xl overflow-hidden mb-10" style={{ border: '1px solid var(--border-color)' }}>
+          <img src={regional.extraPhoto.src} alt={`${d.title} · ${regional.extraPhoto.caption[l]}`} loading="lazy" className="w-full max-h-[460px] object-cover" />
+          <figcaption className="text-xs p-3" style={{ color: 'var(--text-muted)' }}>{regional.extraPhoto.caption[l]} · <a className="underline" href={regional.extraPhoto.source} target="_blank" rel="noopener noreferrer">{t.source}</a></figcaption>
+        </figure>
+      )}
       <Section title={t.stay}><p>{regional?.stay[l] || place.stay}</p></Section>
-      <section className="mb-10"><h2 className="font-display text-2xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>{t.reviews}</h2><p className="mb-3" style={{ color: 'var(--text-secondary)' }}>{t.reviewText}</p><a className="underline" href={mapUrl} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)' }}>{t.reviewLink} · {place.name}</a></section>
-      <section className="rounded-2xl p-6" style={{ background: 'var(--bg-tertiary)' }}><h2 className="font-display text-2xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>{t.guide}</h2><p className="mb-3">{address}</p><p className="mb-3 text-sm" style={{ color: 'var(--text-secondary)' }}>{transportText}</p><a className="underline" href={mapUrl} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)' }}>{t.map}</a><p className="mt-4 text-sm"><a className="underline" href={place.source} target="_blank" rel="noopener noreferrer">{t.source}</a></p></section>
+      <section className="mb-10"><h2 className="font-display text-2xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>{t.reviews}</h2><p className="mb-3" style={{ color: 'var(--text-secondary)' }}>{t.reviewText}</p><a className="underline" href={reviewUrl} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)' }}>{t.reviewLink} · {d.title}</a></section>
+      <section className="rounded-2xl p-6" style={{ background: 'var(--bg-tertiary)' }}><h2 className="font-display text-2xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>{t.guide}</h2><p className="mb-3">{address}</p><p className="mb-3 text-sm" style={{ color: 'var(--text-secondary)' }}>{transportText}</p><a className="underline" href={mapUrl} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)' }}>{t.map}</a>{regional?.coordinates && <p className="mt-3 text-sm"><a className="underline" href={reviewUrl} target="_blank" rel="noopener noreferrer">{about.listing}</a></p>}<p className="mt-4 text-sm"><a className="underline" href={place.source} target="_blank" rel="noopener noreferrer">{t.source}</a></p></section>
       {nearbyLinks.length > 0 && <div className="mt-10"><Section title={t.nearby}><ul className="space-y-2">{nearbyLinks.map((candidate) => <li key={candidate.slug}><a className="underline" href={`/${locale}/nearby/${candidate.slug}`}>{candidate.text[l].title}</a></li>)}</ul></Section></div>}
     </article>
   </main>;

@@ -16,7 +16,7 @@ export default function TopicLinks({ places }: { places: NearbyCard[] }) {
   const nearby = {
     es: { heading: 'Lugares cercanos para combinar la visita', description: 'Lugares de interés en los alrededores y excursiones por Morelos y el Estado de México. Organiza el transporte por separado.', lake: 'Laguna de Zempoala · lago principal', church: 'Parroquia de San Juan Bautista · Huitzilac' },
     en: { heading: 'Nearby places to explore', description: 'Nearby sights and regional day trips in Morelos and the State of Mexico. Plan transport to each destination.', lake: 'Laguna de Zempoala · main lake', church: 'San Juan Bautista Parish · Huitzilac' },
-    zh: { heading: '周边独立景点与区域联游', description: '从国家公园周边到莫雷洛斯州、墨西哥州的文化与自然景点，前往各地请单独安排交通。', lake: 'Laguna de Zempoala · 国家公园主湖', church: 'San Juan Bautista · Huitzilac 历史教堂' },
+    zh: { heading: '周边游览', description: '从国家公园周边到莫雷洛斯州、墨西哥州的文化与自然景点，前往各地请单独安排交通。', lake: 'Laguna de Zempoala · 国家公园主湖', church: 'San Juan Bautista · Huitzilac 历史教堂' },
   }[locale as 'es' | 'en' | 'zh'] || { heading: 'Nearby places', description: '', lake: 'Laguna de Zempoala', church: 'San Juan Bautista Parish' };
 
   return (

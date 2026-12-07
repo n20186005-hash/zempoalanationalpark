@@ -18,10 +18,16 @@
         "route": [
           "Llega por Río Balsas y ubica el acceso cultural",
           "Recorre la explanada y el vestíbulo habilitado",
-          "Entra a la sala indicada en tu boleto"
+          "Entra a la sala indicada en tu boleto",
+          "Antes de salir, vuelve a la explanada y compara el perfil del auditorio con el recinto prehispánico vecino."
         ],
         "photo": "Encuadra los planos inclinados desde la explanada, sin cruzar al recinto arqueológico.",
-        "advice": "Compra el boleto para la función elegida y deja tiempo para localizar tu sala."
+        "advice": "Compra el boleto para la función elegida y deja tiempo para localizar tu sala.",
+        "about": "Desde la explanada, el plano ascendente del auditorio dialoga con las plataformas del recinto prehispánico. La sala principal y los foros exteriores permiten usos distintos, desde conciertos hasta funciones al aire libre.",
+        "faq": {
+          "q": "¿Puedo combinarlo con las pirámides?",
+          "a": "Sí. Empieza por la zona arqueológica si vas durante su horario de visita y cruza después al centro cultural por el acceso de Río Balsas 22. Consulta cada recinto por separado."
+        }
       },
       "en": {
         "title": "Teopanzolco Cultural Centre",
@@ -31,10 +37,16 @@
         "route": [
           "Approach via Río Balsas and find the cultural centre entrance",
           "Walk across the forecourt and through the open foyer",
-          "Use the auditorium entrance printed on your ticket"
+          "Use the auditorium entrance printed on your ticket",
+          "Before leaving, return to the forecourt to compare the auditorium roofline with the neighbouring archaeological complex."
         ],
         "photo": "Frame the sloping roofs from the forecourt on the cultural centre side.",
-        "advice": "Book the particular performance and leave time to find your auditorium."
+        "advice": "Book the particular performance and leave time to find your auditorium.",
+        "about": "From the forecourt, compare the auditorium’s rising roofline with the platforms of the neighbouring pre-Hispanic complex. The main hall and outdoor stages serve different programmes, from concerts to open-air performances.",
+        "faq": {
+          "q": "Can I combine it with the pyramids?",
+          "a": "Yes. Visit the archaeological site during its opening hours, then use the cultural centre entrance at Río Balsas 22. Check the two venues separately."
+        }
       },
       "zh": {
         "title": "特奥潘索尔科文化中心",
@@ -44,10 +56,26 @@
         "route": [
           "沿 Río Balsas 街寻找文化中心入口",
           "穿过前广场和开放的门厅",
-          "按票面信息进入相应演出厅"
+          "按票面信息进入相应演出厅",
+          "离开前回到前广场，把剧场的屋顶轮廓与旁边考古区的台基对照看。"
         ],
         "photo": "留在文化中心一侧，从前广场取景，将几道屋顶斜线一起拍入。",
-        "advice": "按场次购票，留足寻找演出厅的时间。"
+        "advice": "按场次购票，留足寻找演出厅的时间。",
+        "about": "从前广场抬头看剧场逐级抬升的斜面，再与旁边前西班牙时代的台基对照。主厅和露天演出区各有用途，既可举办音乐会，也可安排户外演出。",
+        "faq": {
+          "q": "可以和金字塔一起游览吗？",
+          "a": "可以。先在考古区开放时段参观遗址，再从 Río Balsas 街 22 号进入文化中心。两处分别查询开放安排。"
+        }
+      }
+    },
+    "mapName": "Centro Cultural Teopanzolco",
+    "coordinates": "18.930459,-99.223124",
+    "extraPhoto": {
+      "asset": "https://atlasturistico.morelos.gob.mx/media/images/resources/gallery/51342be2-a043-4d01-9114-c1e5825992e4.webp",
+      "caption": {
+        "es": "Vista desde el auditorio hacia la zona arqueológica",
+        "en": "View from the auditorium towards the archaeological site",
+        "zh": "从剧场望向考古区"
       }
     }
   },
@@ -70,10 +98,16 @@
         "route": [
           "Llega a Amatitlán y ubica la entrada del museo",
           "Recorre las exposiciones abiertas",
-          "Deja el jardín escultórico para una segunda lectura de la colección"
+          "Deja el jardín escultórico para una segunda lectura de la colección",
+          "Regresa del jardín hacia el acceso y observa cómo la pendiente conecta los espacios interiores y exteriores."
         ],
         "photo": "Desde el sendero del jardín, separa la silueta de la escultura del fondo.",
-        "advice": "Consulta la cartelera para saber qué exposiciones están abiertas."
+        "advice": "Consulta la cartelera para saber qué exposiciones están abiertas.",
+        "about": "El jardín escultórico conserva obra de Juan Soriano y la programación de salas cambia. La pendiente del terreno marca el paso del espacio urbano al jardín: recorre ambos antes de elegir qué mirar de nuevo.",
+        "faq": {
+          "q": "¿Conviene empezar por el jardín o las salas?",
+          "a": "Con buena luz, empieza al aire libre para ver las siluetas entre los árboles. Después revisa las exposiciones vigentes y deja tiempo para releer las fichas."
+        }
       },
       "en": {
         "title": "Juan Soriano Museum of Contemporary Art",
@@ -83,10 +117,16 @@
         "route": [
           "Head to Amatitlán and find the museum entrance",
           "See the galleries open on your visit",
-          "Finish in the sculpture garden for a different view of the collection"
+          "Finish in the sculpture garden for a different view of the collection",
+          "Return from the garden towards the entrance and notice how the slope connects the indoor and outdoor spaces."
         ],
         "photo": "Use the garden path to separate a sculpture’s silhouette from its background.",
-        "advice": "Check the exhibition schedule for the galleries open that day."
+        "advice": "Check the exhibition schedule for the galleries open that day.",
+        "about": "The sculpture garden holds work by Juan Soriano while the indoor exhibitions change. The sloping site shapes the transition from the surrounding city to the garden, so explore both before deciding what to revisit.",
+        "faq": {
+          "q": "Should I start in the garden or the galleries?",
+          "a": "In good light, start outdoors to see the silhouettes among the trees. Then visit the current exhibitions and allow time to reread the labels."
+        }
       },
       "zh": {
         "title": "胡安·索里亚诺当代艺术博物馆",
@@ -96,10 +136,26 @@
         "route": [
           "到阿马蒂特兰街区寻找博物馆入口",
           "参观当日开放的展厅",
-          "最后走入雕塑花园，从另一角度认识馆藏"
+          "最后走入雕塑花园，从另一角度认识馆藏",
+          "从花园往入口走，看看坡地如何把室内外空间连起来。"
         ],
         "photo": "在花园步道上调整角度，让雕塑轮廓与背景分开。",
-        "advice": "出发前查看展览日程，确定开放展厅。"
+        "advice": "出发前查看展览日程，确定开放展厅。",
+        "about": "雕塑花园长期陈列胡安·索里亚诺的作品，室内展览则随展期更换。坡地把周围街区与花园衔接起来，建议先把室内外都走一遍，再回头细看。",
+        "faq": {
+          "q": "先逛花园还是展厅？",
+          "a": "光线好时先到户外看树间的雕塑轮廓。随后参观当期展览，留点时间细读展签。"
+        }
+      }
+    },
+    "mapName": "Museo Morelense de Arte Contemporáneo - Juan Soriano",
+    "coordinates": "18.923108,-99.230616",
+    "extraPhoto": {
+      "asset": "https://atlasturistico.morelos.gob.mx/media/images/resources/gallery/8dacde51-b4de-4373-a483-d4f425a0bc53.webp",
+      "caption": {
+        "es": "Detalle de la fachada del museo",
+        "en": "Detail of the museum façade",
+        "zh": "博物馆外墙细节"
       }
     }
   },
@@ -122,10 +178,16 @@
         "route": [
           "Dirígete a Amatlán desde Tepoztlán",
           "Preséntate en el centro para acordar la actividad",
-          "Sigue el recorrido indicado por el equipo comunitario"
+          "Sigue el recorrido indicado por el equipo comunitario",
+          "Vuelve al punto de reunión acordado para el traslado de regreso desde Amatlán."
         ],
         "photo": "Encuadra las cabañas con el relieve y pide permiso antes de fotografiar a participantes de talleres.",
-        "advice": "Acuerda con el centro la actividad, el horario y el regreso antes de salir de Tepoztlán."
+        "advice": "Acuerda con el centro la actividad, el horario y el regreso antes de salir de Tepoztlán.",
+        "about": "Las cabañas y los espacios de encuentro funcionan como base para talleres y actividades comunitarias en Amatlán. El ritmo de la visita lo marca la actividad acordada y el punto de reunión indicado por el equipo local.",
+        "faq": {
+          "q": "¿Puedo llegar desde el centro de Tepoztlán a pie?",
+          "a": "Organiza un traslado hasta Amatlán. Acuerda la recogida de vuelta antes de comenzar la actividad, especialmente si termina por la tarde."
+        }
       },
       "en": {
         "title": "Quetzalcóatl Temachitiani Community Centre",
@@ -135,10 +197,16 @@
         "route": [
           "Head from Tepoztlán to Amatlán",
           "Check in with the centre to arrange your activity",
-          "Follow the route indicated by the community team"
+          "Follow the route indicated by the community team",
+          "Return to the agreed meeting point for your ride back from Amatlán."
         ],
         "photo": "Frame the cabins with the hills and ask permission before photographing workshop participants.",
-        "advice": "Arrange the activity, arrival time and return transport before leaving Tepoztlán."
+        "advice": "Arrange the activity, arrival time and return transport before leaving Tepoztlán.",
+        "about": "Cabins and gathering areas serve as a base for workshops and community activities in Amatlán. Plan the visit around the activity you arrange and the meeting point given by the local team.",
+        "faq": {
+          "q": "Can I walk there from central Tepoztlán?",
+          "a": "Arrange transport to Amatlán. Set a return pickup before the activity starts, especially if it finishes in the afternoon."
+        }
       },
       "zh": {
         "title": "凯察尔科亚特尔社区生态旅游中心",
@@ -148,10 +216,26 @@
         "route": [
           "从特波斯特兰前往阿马特兰",
           "到中心报到并与工作人员确认活动",
-          "按社区人员指引游览"
+          "按社区人员指引游览",
+          "活动结束后回到约定的集合点，在阿马特兰乘车返程。"
         ],
         "photo": "把木屋和山势一起拍入画面，拍摄工作坊参与者前先征得同意。",
-        "advice": "离开特波斯特兰前，与中心约好活动、抵达时间和返程交通。"
+        "advice": "离开特波斯特兰前，与中心约好活动、抵达时间和返程交通。",
+        "about": "木屋和公共活动空间是阿马特兰社区工作坊和活动的集合点。按预约内容安排游览，并以社区团队告知的地点集合。",
+        "faq": {
+          "q": "可以从特波斯特兰镇中心走过去吗？",
+          "a": "建议安排车辆前往阿马特兰。活动开始前约好返程接送，尤其是下午结束的场次。"
+        }
+      }
+    },
+    "mapName": "Centro Comunitario Ecoturístico Quetzalcóatl Temachitiani",
+    "coordinates": "18.96746,-99.038154",
+    "extraPhoto": {
+      "asset": "https://atlasturistico.morelos.gob.mx/media/images/resources/gallery/b7b1925a-bb6c-43f3-b7ea-2b22993f6513.webp",
+      "caption": {
+        "es": "Entorno natural del centro comunitario",
+        "en": "Natural surroundings of the community centre",
+        "zh": "社区中心周边的自然环境"
       }
     }
   },
@@ -162,7 +246,7 @@
     "address": "Camino a Tecuac 44, Tepoztlán, Morelos, México",
     "group": "culture",
     "minutes": "30–60",
-    "source": "https://atlasturistico.morelos.gob.mx/catalogo/?search=Centro+Cultural+Pedro+L%C3%B3pez+El%C3%ADas",
+    "source": "https://sic.cultura.gob.mx/ficha.php?table=centro_cultural&table_id=2895",
     "imageSource": "https://atlasturistico.morelos.gob.mx/catalogo/?search=Centro+Cultural+Pedro+L%C3%B3pez+El%C3%ADas",
     "photo": "https://atlasturistico.morelos.gob.mx/media/images/resources/gallery/3e9e4ba8-0bd0-48c5-be5f-3a89aa34e2e0.webp",
     "text": {
@@ -174,10 +258,16 @@
         "route": [
           "Localiza el centro en Tepoztlán",
           "Pregunta en recepción por salas y actividades",
-          "Dedica un rato a la consulta elegida"
+          "Dedica un rato a la consulta elegida",
+          "Si hay una actividad abierta, termina en el foro o pregunta por el programa de talleres."
         ],
         "photo": "Fotografía la entrada desde la calle y solicita autorización antes de hacer fotos en salas.",
-        "advice": "Reserva la visita para un momento tranquilo y respeta el silencio de la biblioteca."
+        "advice": "Reserva la visita para un momento tranquilo y respeta el silencio de la biblioteca.",
+        "about": "La fundación abrió este espacio en 2014 para acercar la lectura y las artes a Tepoztlán. El conjunto combina salas de distintas edades, un foro para presentaciones y áreas de talleres; la biblioteca sigue siendo el centro del recorrido.",
+        "faq": {
+          "q": "¿Hay espacios para familias con niños?",
+          "a": "La biblioteca cuenta con bebeteca, ludoteca y salas infantil y juvenil. Pregunta en recepción cuáles están abiertas y si hay alguna actividad de lectura."
+        }
       },
       "en": {
         "title": "Pedro López Elías Cultural Centre",
@@ -187,10 +277,16 @@
         "route": [
           "Find the cultural centre in Tepoztlán",
           "Ask reception about open rooms and events",
-          "Spend time with a section of the collection that interests you"
+          "Spend time with a section of the collection that interests you",
+          "Finish at the performance space if an event is open, or ask about the workshop programme."
         ],
         "photo": "Photograph the entrance from the street and ask permission to take pictures inside.",
-        "advice": "Choose a quiet time and keep voices low in reading areas."
+        "advice": "Choose a quiet time and keep voices low in reading areas.",
+        "about": "The foundation opened this venue in 2014 to make reading and the arts more accessible in Tepoztlán. The site brings together rooms for different ages, a performance space and workshop areas, with the library at its centre.",
+        "faq": {
+          "q": "Are there spaces for families with children?",
+          "a": "The library has baby and play areas, plus children’s and youth rooms. Ask reception which are open and whether a reading activity is scheduled."
+        }
       },
       "zh": {
         "title": "佩德罗·洛佩斯·埃利亚斯文化中心",
@@ -200,10 +296,26 @@
         "route": [
           "在特波斯特兰镇内找到文化中心",
           "向前台了解开放阅览室及活动",
-          "选一个感兴趣的主题查阅馆藏"
+          "选一个感兴趣的主题查阅馆藏",
+          "当天有公开活动时，最后到演出区看看，也可询问下一场工作坊。"
         ],
         "photo": "在街上拍摄入口，进入阅览室前先询问摄影规定。",
-        "advice": "选相对安静的时段到访，在阅览区轻声交谈。"
+        "advice": "选相对安静的时段到访，在阅览区轻声交谈。",
+        "about": "基金会于 2014 年开放这处文化空间，让特波斯特兰居民更方便地接触阅读和艺术。馆内分设不同年龄段的阅览室、演出区和工作坊，图书馆是游览重点。",
+        "faq": {
+          "q": "带孩子来有哪些空间可去？",
+          "a": "馆内设有婴幼儿阅览区、游戏区和儿童、青少年阅览室。可在前台询问当天开放的房间和阅读活动。"
+        }
+      }
+    },
+    "mapName": "Centro Cultural Pedro López Elías",
+    "coordinates": "18.981119049295778,-99.07895859154928",
+    "extraPhoto": {
+      "asset": "https://atlasturistico.morelos.gob.mx/media/images/resources/gallery/aed68b44-c685-4476-be04-f99c1ea3f674.webp",
+      "caption": {
+        "es": "Patio del centro cultural",
+        "en": "Cultural centre courtyard",
+        "zh": "文化中心庭院"
       }
     }
   },
@@ -226,10 +338,16 @@
         "route": [
           "Ubica el acceso de Dilao en el trayecto hacia Tepoztlán",
           "Pide al personal el sentido del recorrido",
-          "Haz pausas ante las obras más abiertas al paisaje"
+          "Haz pausas ante las obras más abiertas al paisaje",
+          "Elige una obra para volver a verla desde el costado del sendero antes de salir."
         ],
         "photo": "Prueba una toma baja desde el camino para encuadrar escultura y copa de árbol.",
-        "advice": "Usa zapatos para suelo irregular y consulta las condiciones del recorrido después de lluvia."
+        "advice": "Usa zapatos para suelo irregular y consulta las condiciones del recorrido después de lluvia.",
+        "about": "Las obras de Eduardo Olbés y de otros artistas se reparten por el terreno. Observa primero la pieza desde lejos y después desde un lateral permitido: el cambio de fondo entre follaje, sendero y cerro hace visible cómo se eligió el emplazamiento.",
+        "faq": {
+          "q": "¿Qué conviene hacer tras una lluvia?",
+          "a": "Pregunta qué tramos siguen abiertos y dedica más tiempo a las piezas visibles desde los senderos firmes. Lleva calzado con agarre."
+        }
       },
       "en": {
         "title": "Dilao Sculpture Field",
@@ -239,10 +357,16 @@
         "route": [
           "Locate the Dilao entrance on the approach to Tepoztlán",
           "Ask staff which direction to walk",
-          "Pause at the works with the most open landscape behind them"
+          "Pause at the works with the most open landscape behind them",
+          "Before leaving, return to one work and look again from the side of the path."
         ],
         "photo": "Try a low angle from the path to frame a sculpture and the tree canopy together.",
-        "advice": "Wear shoes for uneven ground and check path conditions after rain."
+        "advice": "Wear shoes for uneven ground and check path conditions after rain.",
+        "about": "Works by Eduardo Olbés and other artists are spread across the grounds. See a piece from a distance and then from an open side path: the shift between woodland, footpath and hill shows how its setting was chosen.",
+        "faq": {
+          "q": "What should I do after rain?",
+          "a": "Ask which sections are open and spend longer with the pieces visible from firm paths. Wear shoes with grip."
+        }
       },
       "zh": {
         "title": "迪劳露天雕塑园",
@@ -252,10 +376,26 @@
         "route": [
           "在前往特波斯特兰的路上找准迪劳入口",
           "向工作人员询问步道游览方向",
-          "在背景最开阔的作品前停留细看"
+          "在背景最开阔的作品前停留细看",
+          "离园前回到一件印象最深的作品旁，从步道侧面再看一次。"
         ],
         "photo": "从步道上压低机位，让雕塑与树冠同时入镜。",
-        "advice": "穿适合不平地面的鞋，雨后先查询步道状况。"
+        "advice": "穿适合不平地面的鞋，雨后先查询步道状况。",
+        "about": "爱德华多·奥尔贝斯和其他艺术家的作品散布在园地里。先远看作品，再沿开放步道绕到侧面，比较树丛、园路和山丘切换为背景时的效果。",
+        "faq": {
+          "q": "下过雨怎么安排游览？",
+          "a": "先问哪些路段开放，多留时间看平稳步道沿途就能看到的作品，穿抓地力好的鞋。"
+        }
+      }
+    },
+    "mapName": "Dilao Campo Escultórico",
+    "coordinates": "18.978818838028165,-99.11814492957747",
+    "extraPhoto": {
+      "asset": "https://atlasturistico.morelos.gob.mx/media/images/resources/gallery/e96f3d15-03d2-43d9-98b0-5da4d1c08619.webp",
+      "caption": {
+        "es": "Escultura al aire libre con el cerro de fondo",
+        "en": "Outdoor sculpture with the hill in the background",
+        "zh": "山丘映衬下的露天雕塑"
       }
     }
   },
@@ -278,10 +418,16 @@
         "route": [
           "Entra por el acceso oficial del INAH",
           "Recorre las plazas siguiendo las rampas abiertas",
-          "Completa la visita con el museo del sitio"
+          "Completa la visita con el museo del sitio",
+          "Si aún tienes tiempo, revisa en el museo la explicación de los relieves que viste en la plaza."
         ],
         "photo": "Usa una vista lateral desde la plaza para mostrar tanto el relieve como la forma del basamento.",
-        "advice": "Lleva agua y reserva tiempo para las subidas y el museo."
+        "advice": "Lleva agua y reserva tiempo para las subidas y el museo.",
+        "about": "Las terrazas hicieron posible construir plazas y edificios ceremoniales sobre laderas. En el Templo de las Serpientes Emplumadas, compara los relieves del basamento con la organización de las plazas antes de repasar las piezas del museo.",
+        "faq": {
+          "q": "¿Se visita el observatorio subterráneo con el recorrido normal?",
+          "a": "Consulta su apertura en taquilla. Organiza el recorrido en torno a las plazas y el museo para tener un itinerario completo incluso cuando el observatorio no reciba visitantes."
+        }
       },
       "en": {
         "title": "Xochicalco Archaeological Site",
@@ -291,10 +437,16 @@
         "route": [
           "Use the official INAH entrance",
           "Cross the plazas by the ramps open to visitors",
-          "Finish in the site museum"
+          "Finish in the site museum",
+          "If time allows, look up the museum’s interpretation of the reliefs you saw in the plaza."
         ],
         "photo": "Shoot from an angle in the plaza to show both the relief and the shape of the platform.",
-        "advice": "Bring water and leave time for the uphill sections and museum."
+        "advice": "Bring water and leave time for the uphill sections and museum.",
+        "about": "Terraces made it possible to build plazas and ceremonial buildings on the slopes. At the Temple of the Feathered Serpents, compare the platform reliefs with the layout of the plazas before looking at the site museum’s objects.",
+        "faq": {
+          "q": "Can I visit the underground observatory on the main circuit?",
+          "a": "Ask at the ticket office whether it is open. Build your visit around the plazas and museum so you have a full itinerary whenever the observatory is closed."
+        }
       },
       "zh": {
         "title": "索奇卡尔科考古遗址",
@@ -304,10 +456,26 @@
         "route": [
           "从 INAH 正式入口进场",
           "沿开放坡道穿行不同广场",
-          "最后参观遗址博物馆"
+          "最后参观遗址博物馆",
+          "若时间充足，在遗址博物馆找一找广场浮雕的解说，对照现场细节。"
         ],
         "photo": "在广场侧面取景，同时表现浮雕和台基的形状。",
-        "advice": "带水，为上坡路段和博物馆分别留出时间。"
+        "advice": "带水，为上坡路段和博物馆分别留出时间。",
+        "about": "梯台让古城得以在坡地上营造广场与礼仪建筑。到羽蛇神庙时，先对照台基浮雕与各广场的位置，再去遗址博物馆看出土文物。",
+        "faq": {
+          "q": "常规路线能进地下观测室吗？",
+          "a": "先向售票处询问当天是否开放。把几个广场和遗址博物馆排进主路线，观测室关闭时也能完整游览。"
+        }
+      }
+    },
+    "mapName": "Zona Arqueológica de Xochicalco",
+    "coordinates": "18.804,-99.296",
+    "extraPhoto": {
+      "asset": "https://atlasturistico.morelos.gob.mx/media/images/resources/gallery/41fa7330-5a5a-4c76-a13f-a0501cb2296f.webp",
+      "caption": {
+        "es": "Panorama de las construcciones de Xochicalco",
+        "en": "View across the buildings at Xochicalco",
+        "zh": "索奇卡尔科遗址建筑全景"
       }
     }
   },
@@ -330,10 +498,16 @@
         "route": [
           "Empieza en la plaza de Ocuituco",
           "Acércate al atrio para observar la portada",
-          "Entra al templo o al claustro solo por las áreas abiertas"
+          "Entra al templo o al claustro solo por las áreas abiertas",
+          "Regresa a la plaza para comparar la fuente de Las Sirenas con los motivos tallados del conjunto."
         ],
         "photo": "Desde el atrio, encuadra el acceso con la ventana del coro.",
-        "advice": "Ajusta la visita al horario de culto y pregunta antes de entrar al claustro."
+        "advice": "Ajusta la visita al horario de culto y pregunta antes de entrar al claustro.",
+        "about": "La portada y el atrio se pueden leer juntos desde la plaza. El claustro añade otro registro: lleva la vista a la fuente de los leones si está abierto, y compara la talla con la fuente de Las Sirenas, en el espacio público.",
+        "faq": {
+          "q": "¿Qué puedo ver si hay misa o el claustro está cerrado?",
+          "a": "Haz el tramo exterior de plaza, fuente, atrio y portada. Deja la visita interior para un horario sin celebraciones y con el acceso abierto."
+        }
       },
       "en": {
         "title": "Santiago Apóstol Former Convent",
@@ -343,10 +517,16 @@
         "route": [
           "Start in the Ocuituco town plaza",
           "Walk into the atrium to see the carved portal",
-          "Enter the church or cloister through areas open to visitors"
+          "Enter the church or cloister through areas open to visitors",
+          "Return to the square and compare the Las Sirenas fountain with the carvings at the complex."
         ],
         "photo": "Frame the portal and choir window together from the atrium.",
-        "advice": "Plan around services and ask before entering the cloister."
+        "advice": "Plan around services and ask before entering the cloister.",
+        "about": "Read the portal and atrium together from the square. The cloister offers another perspective: when it is open, look for the lion fountain and compare its carving with the public Las Sirenas fountain.",
+        "faq": {
+          "q": "What can I see during Mass or when the cloister is closed?",
+          "a": "Walk the outdoor stretch linking the square, fountain, atrium and portal. Save the interior for a time when there is no service and visitor access is open."
+        }
       },
       "zh": {
         "title": "奥奎图科圣雅各伯旧修道院",
@@ -356,10 +536,26 @@
         "route": [
           "从奥奎图科镇广场出发",
           "走到前庭细看雕刻石门",
-          "从访客开放区域参观教堂或回廊"
+          "从访客开放区域参观教堂或回廊",
+          "最后回到广场，对照美人鱼喷泉与修道院石雕的纹样。"
         ],
         "photo": "在前庭把石门及其上方的唱诗席窗一起拍入。",
-        "advice": "避开礼拜时段，进入回廊前先询问。"
+        "advice": "避开礼拜时段，进入回廊前先询问。",
+        "about": "从镇广场可以把前庭和石雕门面一起看清。回廊开放时，可找六角狮子喷泉，再与公共广场的美人鱼喷泉比较雕工。",
+        "faq": {
+          "q": "遇上弥撒或回廊关闭还能看什么？",
+          "a": "先走广场、喷泉、前庭和门面这段室外路线，等礼拜结束且有访客开放时再进入室内。"
+        }
+      }
+    },
+    "mapName": "Ex Convento de Santiago Apóstol - Ocuituco",
+    "coordinates": "18.87755,-98.774299",
+    "extraPhoto": {
+      "asset": "https://atlasturistico.morelos.gob.mx/media/images/resources/gallery/c162d474-0101-4b88-9ba8-e9f31b0ee72f.webp",
+      "caption": {
+        "es": "Detalle frontal de la portada del exconvento",
+        "en": "Front view of the former convent portal",
+        "zh": "旧修道院石雕门面的正面视角"
       }
     }
   },
@@ -382,10 +578,16 @@
         "route": [
           "Entra por la caseta del INAH",
           "Lee los paneles de los relieves accesibles",
-          "Regresa por las terrazas y mira hacia los dos cerros"
+          "Regresa por las terrazas y mira hacia los dos cerros",
+          "Antes de salir, observa desde la zona habilitada cómo las plataformas quedan encajadas al pie del relieve natural."
         ],
         "photo": "Desde el sendero busca un encuadre que muestre el relieve y la roca sin tocar la superficie.",
-        "advice": "Lleva protección solar y calzado firme para las pendientes."
+        "advice": "Lleva protección solar y calzado firme para las pendientes.",
+        "about": "Las figuras talladas en roca conservan información que cambia según el ángulo y la luz. Empieza por los soportes interpretativos y luego levanta la vista hacia el cerro para entender por qué el relieve natural importa tanto como las plataformas.",
+        "faq": {
+          "q": "¿Cómo se solicita una visita guiada?",
+          "a": "El INAH pide concertarla con antelación. Para una visita por libre, llega con margen antes del último acceso y reserva tiempo para los paneles."
+        }
       },
       "en": {
         "title": "Chalcatzingo Archaeological Site",
@@ -395,10 +597,16 @@
         "route": [
           "Enter at the INAH gate",
           "Read the panels beside the accessible carvings",
-          "Return by the terraces and look toward both hills"
+          "Return by the terraces and look toward both hills",
+          "Before leaving, use an authorized viewpoint to see how the platforms fit below the natural rock formations."
         ],
         "photo": "From the path, frame a carving with its rock face and keep hands off the surface.",
-        "advice": "Bring sun protection and shoes with grip for the slopes."
+        "advice": "Bring sun protection and shoes with grip for the slopes.",
+        "about": "The carved figures reveal different details as the angle and light change. Start with the interpretation panels, then look towards the hill to see why the natural rock matters as much as the built platforms.",
+        "faq": {
+          "q": "How do I request a guided visit?",
+          "a": "INAH asks visitors to arrange it ahead of time. For a self-guided visit, arrive well before the last admission time and allow time to read the panels."
+        }
       },
       "zh": {
         "title": "查尔卡钦戈考古遗址",
@@ -408,10 +616,26 @@
         "route": [
           "从 INAH 入口进场",
           "阅读开放岩刻旁的说明牌",
-          "沿梯台返回并回望两座山"
+          "沿梯台返回并回望两座山",
+          "离开前从开放观景位置看看台基如何嵌在天然岩体下方。"
         ],
         "photo": "在步道上用同一个画面呈现雕刻和岩壁，勿触碰刻面。",
-        "advice": "携带防晒用品，穿抓地力较好的鞋走坡段。"
+        "advice": "携带防晒用品，穿抓地力较好的鞋走坡段。",
+        "about": "随着视角和光线变化，岩刻人物的轮廓和细节会逐渐显现。先读解说牌，再抬头观察山体，体会天然岩壁为何和人工台基同样重要。",
+        "faq": {
+          "q": "如何预约导览？",
+          "a": "INAH 要求提前联系安排。自行游览请在最晚入场之前留足时间，沿途停下来阅读解说牌。"
+        }
+      }
+    },
+    "mapName": "Zona Arqueológica de Chalcatzingo",
+    "coordinates": "18.677,-98.771",
+    "extraPhoto": {
+      "asset": "https://atlasturistico.morelos.gob.mx/media/images/resources/gallery/3fb4c9ea-6e0d-4553-9884-19a5ee3c1868.webp",
+      "caption": {
+        "es": "Fotografía de archivo del sitio arqueológico",
+        "en": "Archival photograph of the archaeological site",
+        "zh": "考古遗址的档案照片"
       }
     }
   },
@@ -434,10 +658,16 @@
         "route": [
           "Entra por Matamoros 14",
           "Sigue los senderos entre las colecciones",
-          "Detente en los letreros de plantas medicinales"
+          "Detente en los letreros de plantas medicinales",
+          "Cierra el paseo mirando el trazado de los senderos junto a la casa del jardín."
         ],
         "photo": "Busca detalles de hojas y flores desde el sendero, sin tocar los ejemplares.",
-        "advice": "Evita cortar plantas o probar remedios a partir de los rótulos."
+        "advice": "Evita cortar plantas o probar remedios a partir de los rótulos.",
+        "about": "En Acapantzingo, el jardín relaciona las colecciones vivas con el conocimiento tradicional sobre las plantas. Detente ante los rótulos y mira plantas de porte distinto una junto a otra, desde los espacios de jardín hasta los alrededores de la casa.",
+        "faq": {
+          "q": "¿Se puede entrar directamente desde el centro histórico de Cuernavaca?",
+          "a": "El acceso está en Matamoros 14, en Acapantzingo. Si ya estás en el centro, pide un taxi a esa dirección y reserva el paseo a pie para el interior del jardín."
+        }
       },
       "en": {
         "title": "Cuernavaca Ethnobotanical Garden",
@@ -447,10 +677,16 @@
         "route": [
           "Enter at Matamoros 14",
           "Follow the paths through the collections",
-          "Pause at the medicinal plant labels"
+          "Pause at the medicinal plant labels",
+          "Finish by looking at the layout of the paths near the garden house."
         ],
         "photo": "Pick out leaf and flower detail from the path without touching specimens.",
-        "advice": "Leave plants in place and treat medicinal labels as cultural information."
+        "advice": "Leave plants in place and treat medicinal labels as cultural information.",
+        "about": "In Acapantzingo, the garden connects living collections with traditional plant knowledge. Pause at the labels and compare plants of different sizes, from the garden beds to the area around the house.",
+        "faq": {
+          "q": "Can I enter directly from the historic centre of Cuernavaca?",
+          "a": "The entrance is at Matamoros 14 in Acapantzingo. From the old town, take a taxi to that address and save your walking time for the garden."
+        }
       },
       "zh": {
         "title": "库埃纳瓦卡民族植物园",
@@ -460,10 +696,25 @@
         "route": [
           "从 Matamoros 街 14 号进入",
           "沿步道观察园内各类植物",
-          "在药用植物标牌前仔细阅读"
+          "在药用植物标牌前仔细阅读",
+          "临走前在园内院舍附近看看步道如何分岔和交会。"
         ],
         "photo": "在步道上拍叶片和花朵细节，避免触碰植株。",
-        "advice": "勿采摘植物，标牌介绍的传统用途可作为文化知识了解。"
+        "advice": "勿采摘植物，标牌介绍的传统用途可作为文化知识了解。",
+        "about": "在阿卡潘钦戈，植物园通过活体植物收藏介绍地方传统植物知识。从种植区到院舍周围，可停下来读标牌，对比不同植株的形态。",
+        "faq": {
+          "q": "可以从库埃纳瓦卡老城直接入园吗？",
+          "a": "入口位于阿卡潘钦戈 Matamoros 街 14 号。从老城可打车到该地址，把步行时间留给园内。"
+        }
+      }
+    },
+    "mapName": "Jardín Etnobotánico del Centro INAH Morelos",
+    "extraPhoto": {
+      "asset": "https://lugares.inah.gob.mx/sites/default/files/museos/20170215_jardin.jpg",
+      "caption": {
+        "es": "Senderos y casa del jardín etnobotánico",
+        "en": "Garden paths and house at the ethnobotanical garden",
+        "zh": "民族植物园步道与院舍"
       }
     }
   },
@@ -486,10 +737,16 @@
         "route": [
           "Empieza en la entrada de la calle Amajac",
           "Sube por las escaleras del sitio a tu ritmo",
-          "Observa el templo y el valle desde las áreas permitidas"
+          "Observa el templo y el valle desde las áreas permitidas",
+          "Desciende por las mismas escaleras y, al volver a Amajac, continúa al museo si te queda tiempo."
         ],
         "photo": "Desde una plataforma habilitada, relaciona los templos con el perfil del cerro.",
-        "advice": "Cuenta con una subida por escaleras y lleva agua antes de entrar."
+        "advice": "Cuenta con una subida por escaleras y lleva agua antes de entrar.",
+        "about": "El templo principal de Cuauhtinchán y partes de su acceso se tallaron en la ladera. Desde las zonas habilitadas, fíjate en dónde termina la roca natural y comienza la forma arquitectónica, y mira la relación del santuario con el valle.",
+        "faq": {
+          "q": "¿El museo de la calle Amajac forma parte de la subida?",
+          "a": "El museo universitario tiene entrada propia en la esquina con Agustín Melgar. Haz el ascenso al sitio arqueológico primero si prefieres subir con la temperatura más fresca."
+        }
       },
       "en": {
         "title": "Malinalco Archaeological Site",
@@ -499,10 +756,16 @@
         "route": [
           "Start at the entrance on Calle Amajac",
           "Climb the site steps at your own pace",
-          "View the temple and valley from authorized areas"
+          "View the temple and valley from authorized areas",
+          "Descend by the same stairs and continue to the museum from Amajac if time allows."
         ],
         "photo": "Use a permitted platform to frame the temples against the hillside.",
-        "advice": "Plan for stairs and bring water before entering."
+        "advice": "Plan for stairs and bring water before entering.",
+        "about": "Cuauhtinchán’s principal temple and parts of its approach were carved into the slope. From authorized areas, look for the transition between natural rock and built form, and see how the sanctuary overlooks the valley.",
+        "faq": {
+          "q": "Is the Amajac Street museum part of the climb?",
+          "a": "The university museum has its own entrance at Agustín Melgar. Tackle the archaeological climb first if you prefer ascending in cooler conditions."
+        }
       },
       "zh": {
         "title": "马利纳尔科考古遗址",
@@ -512,10 +775,25 @@
         "route": [
           "从 Amajac 街入口开始",
           "按自身体力走遗址台阶上山",
-          "从允许停留的位置观看神庙和谷地"
+          "从允许停留的位置观看神庙和谷地",
+          "沿原台阶下山。回到 Amajac 街后，若时间允许，可继续参观大学博物馆。"
         ],
         "photo": "在开放平台以山坡轮廓衬托神庙。",
-        "advice": "入场前带水，按需要给连续上坡台阶留出休息时间。"
+        "advice": "入场前带水，按需要给连续上坡台阶留出休息时间。",
+        "about": "夸乌特钦昌主神庙以及部分进场路线直接从坡地岩体开凿而成。从开放区域观察天然岩壁如何过渡到建筑形体，再看神庙与谷地的相对位置。",
+        "faq": {
+          "q": "Amajac 街上的博物馆也在登山路线上吗？",
+          "a": "大学博物馆在 Agustín Melgar 街角另有入口。想在较凉爽的时段爬坡，可先走考古区上山路线。"
+        }
+      }
+    },
+    "mapName": "Zona Arqueológica de Malinalco Cuauhtinchán",
+    "extraPhoto": {
+      "asset": "https://lugares.inah.gob.mx/sites/default/files/zonas/DSC_7930-Z_A_DE_MALINALCO_EDO_DE_MEXICO_5.jpg",
+      "caption": {
+        "es": "Detalle de las estructuras excavadas",
+        "en": "Detail of the excavated structures",
+        "zh": "考古发掘区的建筑细节"
       }
     }
   },
@@ -538,10 +816,16 @@
         "route": [
           "Entra por la esquina de Amajac y Agustín Melgar",
           "Recorre las salas arqueológicas",
-          "Termina con las secciones de entorno natural y cultura local"
+          "Termina con las secciones de entorno natural y cultura local",
+          "Al salir, reconoce la esquina de Amajac y Agustín Melgar desde la que podrás continuar hacia el centro o hacia el cerro."
         ],
         "photo": "Fotografía la fachada desde la esquina y consulta las reglas para fotografiar la colección.",
-        "advice": "Combina el museo con el sitio arqueológico y deja tiempo separado para la subida al cerro."
+        "advice": "Combina el museo con el sitio arqueológico y deja tiempo separado para la subida al cerro.",
+        "about": "El edificio se construyó entre 1999 y 2001 para exponer el patrimonio de Malinalco. Sus salas ponen en relación la arqueología y la historia natural; busca una pieza de cada sección para entender el valle desde varias perspectivas.",
+        "faq": {
+          "q": "¿Qué orden tiene más sentido para visitar el museo y el cerro?",
+          "a": "Sube al Cerro de los Ídolos primero si tienes buena luz y tiempo para las escaleras. De vuelta en Amajac, entra al museo en la esquina con Agustín Melgar."
+        }
       },
       "en": {
         "title": "Luis Mario Schneider University Museum",
@@ -551,10 +835,16 @@
         "route": [
           "Enter at Amajac and Agustín Melgar",
           "Visit the archaeology rooms",
-          "Finish with natural history and local culture"
+          "Finish with natural history and local culture",
+          "On leaving, find the Amajac and Agustín Melgar corner for onward walks to the town centre or the hill."
         ],
         "photo": "Photograph the façade from the corner and ask about photography rules for collections.",
-        "advice": "Pair the museum with the archaeological site and allow separate time for the hill climb."
+        "advice": "Pair the museum with the archaeological site and allow separate time for the hill climb.",
+        "about": "The building was purpose-built between 1999 and 2001 to present Malinalco’s heritage. Its galleries connect archaeology with natural history. Pick one object from each section to read the valley from several perspectives.",
+        "faq": {
+          "q": "What order works best for the museum and the hill?",
+          "a": "Climb Cerro de los Ídolos first if you have good light and time for the stairs. Back on Amajac, enter the museum at the Agustín Melgar corner."
+        }
       },
       "zh": {
         "title": "路易斯·马里奥·施奈德大学博物馆",
@@ -564,10 +854,25 @@
         "route": [
           "从 Amajac 与 Agustín Melgar 两街交会处入馆",
           "参观考古展厅",
-          "最后看自然环境和地方文化展区"
+          "最后看自然环境和地方文化展区",
+          "出馆时认准 Amajac 与 Agustín Melgar 的转角，可从这里继续走向镇中心或山上遗址。"
         ],
         "photo": "从街角拍博物馆正面，拍摄馆藏前询问规定。",
-        "advice": "可与考古区安排在同一天，并单独给登山留出时间。"
+        "advice": "可与考古区安排在同一天，并单独给登山留出时间。",
+        "about": "馆舍于 1999 至 2001 年为展示马利纳尔科遗产而建。展厅把考古与自然史串在一起，可各选一件展品细读，从不同角度认识这片谷地。",
+        "faq": {
+          "q": "博物馆和山上遗址按什么顺序参观？",
+          "a": "光线合适、登阶时间充足时，可先登偶像山。回到 Amajac 街后，从 Agustín Melgar 街角进入博物馆。"
+        }
+      }
+    },
+    "mapName": "Museo Universitario Dr. Luis Mario Schneider",
+    "extraPhoto": {
+      "asset": "https://sic.cultura.gob.mx/galeria_imagen/a9e8fd150a888235fc66bcd89b907be0.png",
+      "caption": {
+        "es": "Exposición del museo universitario",
+        "en": "Exhibition at the university museum",
+        "zh": "大学博物馆展陈实景"
       }
     }
   },
@@ -590,10 +895,16 @@
         "route": [
           "Llega a pie desde el centro",
           "Recorre los puestos antes de pedir",
-          "Termina con una compra para llevar o un último paseo por la plaza"
+          "Termina con una compra para llevar o un último paseo por la plaza",
+          "Si vas al exconvento después de comer, sal hacia la plaza y sigue a pie hasta el atrio."
         ],
         "photo": "Pregunta a los comerciantes antes de retratar los puestos o fotografiar de cerca a personas.",
-        "advice": "Lleva efectivo en billetes pequeños y evita detenerte en pasillos concurridos."
+        "advice": "Lleva efectivo en billetes pequeños y evita detenerte en pasillos concurridos.",
+        "about": "En el mercado, los locales de comida preparada conviven con puestos de fruta, verdura y otros ingredientes. Recorre primero los pasillos de venta y después elige dónde sentarte: así se aprecia la diferencia entre el abasto diario y la cocina para visitantes.",
+        "faq": {
+          "q": "¿Dónde hago una pausa sin entorpecer el paso?",
+          "a": "Si vas a comer, busca un lugar en el comedor. Para una foto o para consultar el mapa, sal del pasillo y detente en un espacio libre cerca de la entrada."
+        }
       },
       "en": {
         "title": "Tepoztlán Municipal Market",
@@ -603,10 +914,16 @@
         "route": [
           "Walk over from the town centre",
           "Browse the stalls before ordering",
-          "Finish with something to take away or a last walk across the plaza"
+          "Finish with something to take away or a last walk across the plaza",
+          "If you are visiting the former convent after eating, head out to the square and continue on foot to its atrium."
         ],
         "photo": "Ask before photographing a stall or taking close portraits of traders.",
-        "advice": "Bring small cash denominations and keep busy aisles clear."
+        "advice": "Bring small cash denominations and keep busy aisles clear.",
+        "about": "Prepared-food counters sit alongside produce and ingredients in the market. Browse the sales aisles before choosing a seat to see how the town’s daily food shopping fits alongside the places to eat.",
+        "faq": {
+          "q": "Where can I stop without getting in the way?",
+          "a": "Find a seat at a food counter to eat. For a photograph or a map check, step out of the aisle and find an open spot near the entrance."
+        }
       },
       "zh": {
         "title": "特波斯特兰市集",
@@ -616,10 +933,26 @@
         "route": [
           "从镇中心步行前往",
           "逛一圈摊位再决定点什么",
-          "买些外带食品或回广场散步"
+          "买些外带食品或回广场散步",
+          "饭后要去旧修道院，可出市场先到广场，再步行到修道院前庭。"
         ],
         "photo": "拍摄摊位或近距离拍人之前，先询问摊主。",
-        "advice": "准备小面额现金，别在拥挤的过道停留。"
+        "advice": "准备小面额现金，别在拥挤的过道停留。",
+        "about": "市场里既有供应熟食的柜台，也有卖水果、蔬菜和日常食材的摊位。先逛采购通道再找地方坐下用餐，更容易看出当地采购与市场小吃如何共存。",
+        "faq": {
+          "q": "在哪里停下来不挡路？",
+          "a": "吃饭可在餐饮区找座位。想拍照或查看地图时，先离开市场过道，到入口附近的空地再停下。"
+        }
+      }
+    },
+    "mapName": "Mercado Municipal de Tepoztlán",
+    "coordinates": "18.985434925446558,-99.0985014352337",
+    "extraPhoto": {
+      "asset": "https://atlasturistico.morelos.gob.mx/media/images/resources/gallery/fd5f51d0-cd26-49f9-82bb-e6b01ae3e532.webp",
+      "caption": {
+        "es": "Pasillos interiores del mercado municipal",
+        "en": "Interior aisles of the municipal market",
+        "zh": "市集内的购物通道"
       }
     }
   },
@@ -642,10 +975,16 @@
         "route": [
           "Llega por avenida Morelos",
           "Pregunta qué exposiciones están abiertas",
-          "Cierra el recorrido en el patio si el acceso está habilitado"
+          "Cierra el recorrido en el patio si el acceso está habilitado",
+          "Vuelve a avenida Morelos para enlazar a pie con el Jardín Borda o la catedral."
         ],
         "photo": "Encuadra el patio desde un extremo para mostrar la relación entre los corredores.",
-        "advice": "Consulta la cartelera municipal y combina la visita con una caminata por avenida Morelos."
+        "advice": "Consulta la cartelera municipal y combina la visita con una caminata por avenida Morelos.",
+        "about": "La Casa de la Cañada conserva el patio central, los arcos y techos con vigas de una casona del siglo XVIII. Antes de recorrer las exposiciones, párate junto a una arcada y mira cómo el patio lleva luz hacia los corredores.",
+        "faq": {
+          "q": "¿Se puede incluir en un paseo por avenida Morelos?",
+          "a": "Sí. Sitúa primero el número 265 y reserva tiempo adicional para el Jardín Borda y la catedral, con sus propios accesos y horarios."
+        }
       },
       "en": {
         "title": "Cuernavaca City Museum",
@@ -655,10 +994,16 @@
         "route": [
           "Approach via Avenida Morelos",
           "Ask which exhibitions are open",
-          "Finish in the courtyard when it is accessible"
+          "Finish in the courtyard when it is accessible",
+          "Return to Avenida Morelos to walk on to Jardín Borda or the cathedral."
         ],
         "photo": "Frame the courtyard from one end to connect the surrounding corridors in the picture.",
-        "advice": "Check the city programme and pair the museum with a walk along Avenida Morelos."
+        "advice": "Check the city programme and pair the museum with a walk along Avenida Morelos.",
+        "about": "Casa de la Cañada retains the central courtyard, arches and beamed ceilings of an eighteenth-century house. Before entering the galleries, pause at an arch to see how the courtyard brings light into the corridors.",
+        "faq": {
+          "q": "Does it fit into a walk along Avenida Morelos?",
+          "a": "Yes. Locate number 265 and allow extra time for Jardín Borda and the cathedral, each with its own entrance and opening times."
+        }
       },
       "zh": {
         "title": "库埃纳瓦卡城市博物馆",
@@ -668,10 +1013,26 @@
         "route": [
           "沿 Morelos 大道前往",
           "先询问当天有哪些开放展览",
-          "如庭院开放，最后到院内走走"
+          "如庭院开放，最后到院内走走",
+          "回到莫雷洛斯大道，可继续步行去博尔达花园或大教堂。"
         ],
         "photo": "在庭院一端取景，把几侧廊道的关系拍出来。",
-        "advice": "查看市政府活动日程，并安排沿 Morelos 大道步行游览。"
+        "advice": "查看市政府活动日程，并安排沿 Morelos 大道步行游览。",
+        "about": "卡尼亚达旧宅保留着 18 世纪宅院的中央庭院、拱券和木梁顶。进展厅前，可在一道拱门旁停一下，看看庭院如何给周围廊道采光。",
+        "faq": {
+          "q": "可以把它排进莫雷洛斯大道的步行线路吗？",
+          "a": "可以。先找清 265 号，再给博尔达花园和大教堂留出时间，分别走各自的入口。"
+        }
+      }
+    },
+    "mapName": "Museo de la Ciudad de Cuernavaca",
+    "coordinates": "18.920327,-99.237726",
+    "extraPhoto": {
+      "asset": "https://atlasturistico.morelos.gob.mx/media/images/resources/gallery/6085b024-6d82-4a9e-9936-5d8fd46c3d3e.webp",
+      "caption": {
+        "es": "Arcadas y cubierta del patio del museo",
+        "en": "Arcades and canopy over the museum courtyard",
+        "zh": "博物馆庭院的拱廊和顶棚"
       }
     }
   },
@@ -694,10 +1055,16 @@
         "route": [
           "Llega a la sede del museo en el centro",
           "Pregunta por las salas de la exposición vigente",
-          "Vuelve a la pieza que más te interese y relee su cédula"
+          "Vuelve a la pieza que más te interese y relee su cédula",
+          "Al salir a avenida Morelos, continúa hacia el Jardín Borda si quieres incorporar un paseo al aire libre."
         ],
         "photo": "Usa la fachada como recuerdo e infórmate de las normas de foto en salas.",
-        "advice": "Revisa la programación universitaria y reserva tiempo para las explicaciones de sala."
+        "advice": "Revisa la programación universitaria y reserva tiempo para las explicaciones de sala.",
+        "about": "La colección reúne textiles, cerámica y tallas de distintas procedencias. Lee las fichas de autoría antes de comparar las obras: dos piezas hechas con la misma técnica pueden responder a tradiciones y decisiones artísticas diferentes.",
+        "faq": {
+          "q": "¿Qué hago si solo tengo tiempo para una sala?",
+          "a": "Elige una técnica, como tejido o alfarería, y compara dos obras por comunidad, materiales y autoría. Después pregunta cuál es la siguiente sala si quieres profundizar."
+        }
       },
       "en": {
         "title": "Museum of Contemporary Indigenous Art",
@@ -707,10 +1074,16 @@
         "route": [
           "Head to the museum in the city centre",
           "Ask which rooms hold the current exhibition",
-          "Return to the work that most interests you and read its label again"
+          "Return to the work that most interests you and read its label again",
+          "Back on Avenida Morelos, continue to Jardín Borda if you want an outdoor walk."
         ],
         "photo": "Photograph the building exterior and check gallery photography rules.",
-        "advice": "Check the university’s programme and allow time to read gallery texts."
+        "advice": "Check the university’s programme and allow time to read gallery texts.",
+        "about": "The collection includes textiles, ceramics and carvings from several communities. Read the attribution labels before comparing the works: objects made with the same technique can reflect different traditions and creative decisions.",
+        "faq": {
+          "q": "What if I only have time for one room?",
+          "a": "Pick a technique such as weaving or pottery and compare two works by community, material and maker. Ask which gallery continues the subject if you have more time."
+        }
       },
       "zh": {
         "title": "当代原住民艺术博物馆",
@@ -720,10 +1093,26 @@
         "route": [
           "前往市中心的博物馆",
           "询问当期展览所在展厅",
-          "回到最感兴趣的作品前再读一次展签"
+          "回到最感兴趣的作品前再读一次展签",
+          "回到莫雷洛斯大道后，想在户外继续散步，可走去博尔达花园。"
         ],
         "photo": "可拍摄馆舍外观，展厅摄影需遵守馆方规定。",
-        "advice": "出发前查看大学发布的展览日程，为阅读展览说明留出时间。"
+        "advice": "出发前查看大学发布的展览日程，为阅读展览说明留出时间。",
+        "about": "馆藏涵盖不同社区制作的纺织品、陶器和雕刻。对比作品前先读作者与出处标签，同一种技法可以体现不同地方传统和创作选择。",
+        "faq": {
+          "q": "如果只来得及看一个展厅呢？",
+          "a": "可选织造或陶艺等一种技法，比较两件作品的社区、材料和作者。有时间再向馆方询问下一间相关展厅。"
+        }
+      }
+    },
+    "mapName": "Museo de Arte Indígena Contemporáneo (maic)",
+    "coordinates": "18.921503,-99.237852",
+    "extraPhoto": {
+      "asset": "https://atlasturistico.morelos.gob.mx/media/images/resources/gallery/91369238-9e39-4ccd-8e49-c4dd8a66271a.webp",
+      "caption": {
+        "es": "Actividad cultural en el museo",
+        "en": "Cultural event inside the museum",
+        "zh": "博物馆内的文化活动"
       }
     }
   },
@@ -746,10 +1135,16 @@
         "route": [
           "Busca la entrada habilitada de El Texcal en Jiutepec",
           "Pregunta por los caminos abiertos",
-          "Observa el paisaje volcánico desde el recorrido autorizado"
+          "Observa el paisaje volcánico desde el recorrido autorizado",
+          "Haz una última pausa en un claro del camino para observar la transición entre basalto y vegetación."
         ],
         "photo": "Encuadra la roca basáltica desde el sendero, dejando el arbolado como fondo.",
-        "advice": "Confirma el acceso del día y mantente fuera de las áreas de conservación señalizadas."
+        "advice": "Confirma el acceso del día y mantente fuera de las áreas de conservación señalizadas.",
+        "about": "La roca volcánica fracturada favorece la infiltración de agua y ayuda a explicar la importancia del humedal de Hueyapan. Dedica una pausa a observar el borde entre el agua, el terreno abierto y la vegetación, desde un sendero autorizado.",
+        "faq": {
+          "q": "¿En qué me fijo si voy a observar aves?",
+          "a": "Elige un punto tranquilo y mira primero las orillas y los claros, con prismáticos si los tienes. Evita acercarte al agua fuera del recorrido abierto."
+        }
       },
       "en": {
         "title": "El Texcal State Park",
@@ -759,10 +1154,16 @@
         "route": [
           "Find the open El Texcal entrance in Jiutepec",
           "Ask which trails are open",
-          "See the volcanic landscape from the authorized route"
+          "See the volcanic landscape from the authorized route",
+          "Make a final stop in a clearing on the path to observe the transition from basalt to vegetation."
         ],
         "photo": "Frame the basalt from the path with trees in the background.",
-        "advice": "Check the day’s access arrangements and respect signed conservation areas."
+        "advice": "Check the day’s access arrangements and respect signed conservation areas.",
+        "about": "Fractured volcanic rock helps water soak into the ground and explains part of the importance of the Hueyapan wetland. From an authorized path, pause to observe the meeting of water, open ground and vegetation.",
+        "faq": {
+          "q": "Where should I look for birds?",
+          "a": "Choose a quiet spot and scan the banks and clearings first, using binoculars if you have them. Stay on the open route near the water."
+        }
       },
       "zh": {
         "title": "埃尔特斯卡尔州立公园",
@@ -772,10 +1173,26 @@
         "route": [
           "在希乌特佩克找到开放入口",
           "向管理人员询问可走的步道",
-          "沿获准路线观察火山地貌"
+          "沿获准路线观察火山地貌",
+          "临走前在步道开阔处停一下，观察玄武岩地表向植被过渡的地带。"
         ],
         "photo": "从步道拍玄武岩，以树木作为背景。",
-        "advice": "事先了解当天进场安排，并遵守保护区域标识。"
+        "advice": "事先了解当天进场安排，并遵守保护区域标识。",
+        "about": "断裂的火山岩有利于水分渗入地下，这也是理解韦亚潘湿地的重要线索。可在开放步道停下，观察水面、开阔地和植被的交界。",
+        "faq": {
+          "q": "观鸟时从哪里开始看？",
+          "a": "找个安静的停留点，先用眼睛或望远镜扫过岸边与林间空地。水边也走开放线路。"
+        }
+      }
+    },
+    "mapName": "Parque Estatal El Texcal",
+    "coordinates": "18.899075,-99.148677",
+    "extraPhoto": {
+      "asset": "https://atlasturistico.morelos.gob.mx/media/images/resources/gallery/9aa6ff32-8c18-44ab-8ad2-c3807445b81c.webp",
+      "caption": {
+        "es": "Zona recreativa del parque estatal",
+        "en": "Recreation area at the state park",
+        "zh": "州立公园休闲区"
       }
     }
   },
@@ -798,10 +1215,16 @@
         "route": [
           "Busca el acceso de Palmira en Temixco",
           "Pregunta por las albercas y senderos abiertos",
-          "Recorre el tramo señalado cerca del río"
+          "Recorre el tramo señalado cerca del río",
+          "Vuelve por el sendero abierto hacia las zonas de descanso; evita atajos por la ribera."
         ],
         "photo": "Fotografía el cauce desde terreno firme dentro del recorrido autorizado.",
-        "advice": "Reserva con antelación si eliges cabaña o una actividad grupal."
+        "advice": "Reserva con antelación si eliges cabaña o una actividad grupal.",
+        "about": "En Palmira puedes combinar la zona recreativa de albercas y cabañas con un tramo de caminata cerca del río. Primero identifica el acceso a los senderos y las áreas de baño abiertas para repartir bien el tiempo.",
+        "faq": {
+          "q": "¿Es posible hacer una visita corta sin reservar cabaña?",
+          "a": "Pregunta al parque por el acceso de día. Si solo tienes unas horas, elige entre descansar junto a la alberca y recorrer el tramo abierto cerca del río."
+        }
       },
       "en": {
         "title": "Palmira Ecotourism Park",
@@ -811,10 +1234,16 @@
         "route": [
           "Find the Palmira entrance in Temixco",
           "Ask which pools and paths are open",
-          "Walk the marked section near the river"
+          "Walk the marked section near the river",
+          "Return along the open trail to the rest areas and stay off riverside shortcuts."
         ],
         "photo": "Photograph the riverbed from firm ground along the authorized route.",
-        "advice": "Book ahead for a cabin or organised group activity."
+        "advice": "Book ahead for a cabin or organised group activity.",
+        "about": "At Palmira you can combine the pools and cabin area with a short walk near the river. Locate the trail access and the open bathing areas first so you can divide your time between them.",
+        "faq": {
+          "q": "Can I make a short visit without booking a cabin?",
+          "a": "Ask the park about day access. With only a few hours, choose between time by the pools and the open walk near the river."
+        }
       },
       "zh": {
         "title": "帕尔米拉生态旅游公园",
@@ -824,10 +1253,26 @@
         "route": [
           "在特米斯科找到帕尔米拉入口",
           "询问当天开放的泳池和步道",
-          "沿标识走一段近河步道"
+          "沿标识走一段近河步道",
+          "沿开放步道回休息区，河岸没有标志的近路不宜走。"
         ],
         "photo": "在开放线路上的稳固地面拍摄河床。",
-        "advice": "选择木屋或团体活动时，先向园区预约。"
+        "advice": "选择木屋或团体活动时，先向园区预约。",
+        "about": "在帕尔米拉，可以把泳池和木屋一带的休闲安排与河边短距离步行结合起来。先找清步道入口和开放的游泳区，再分配时间。",
+        "faq": {
+          "q": "不订木屋也能短时间游览吗？",
+          "a": "向园区查询日间入园安排。只有几小时的话，可选泳池休息或走一段开放的近河步道。"
+        }
+      }
+    },
+    "mapName": "Parque Ecoturístico Palmira",
+    "coordinates": "18.8748,-99.24282",
+    "extraPhoto": {
+      "asset": "https://atlasturistico.morelos.gob.mx/media/images/resources/gallery/a30b173a-d7f8-4971-aac0-737cf45a0f61.webp",
+      "caption": {
+        "es": "Alberca de Palmira y vegetación del parque",
+        "en": "Palmira pool with the park’s vegetation",
+        "zh": "帕尔米拉的泳池与园区植被"
       }
     }
   },
@@ -850,10 +1295,16 @@
         "route": [
           "Empieza en el centro del pueblo",
           "Pasa por el atrio de San Juan Bautista",
-          "Continúa a pie hacia las calles de talleres y capillas"
+          "Continúa a pie hacia las calles de talleres y capillas",
+          "Vuelve a la plaza por otra calle de barrio y observa cómo cambia la vista del cerro entre las casas."
         ],
         "photo": "Usa las calles del centro para encuadrar los tejados con los cerros al fondo.",
-        "advice": "Ajusta el recorrido durante fiestas y verifica el acceso de cada capilla antes de entrar."
+        "advice": "Ajusta el recorrido durante fiestas y verifica el acceso de cada capilla antes de entrar.",
+        "about": "El conjunto de San Juan Bautista da una referencia para orientarte. Al salir del atrio, sigue una calle de barrio para ver cómo las capillas, los comercios de cerámica y las vistas hacia los cerros cambian el carácter del paseo.",
+        "faq": {
+          "q": "¿Dónde empiezo si solo quiero recorrer el casco antiguo?",
+          "a": "Llega a la plaza y usa San Juan Bautista como referencia. Después elige una calle con alfarería y vuelve a la plaza antes de salir."
+        }
       },
       "en": {
         "title": "Tlayacapan Historic Centre",
@@ -863,10 +1314,16 @@
         "route": [
           "Start in the town centre",
           "Walk past the San Juan Bautista atrium",
-          "Continue on foot to streets with workshops and chapels"
+          "Continue on foot to streets with workshops and chapels",
+          "Loop back to the square along another neighbourhood street and see how the view of the hills changes between houses."
         ],
         "photo": "Frame rooftops with the hills from one of the central streets.",
-        "advice": "Allow for changes during festivals and check each chapel’s visiting arrangements."
+        "advice": "Allow for changes during festivals and check each chapel’s visiting arrangements.",
+        "about": "The San Juan Bautista complex gives you a landmark to navigate by. Leave the atrium along a neighbourhood street and see how chapels, pottery shops and hill views change the character of the walk.",
+        "faq": {
+          "q": "Where should I start if I only want to see the old town?",
+          "a": "Begin at the main square and use San Juan Bautista to get your bearings. Pick a street with pottery shops and loop back to the square."
+        }
       },
       "zh": {
         "title": "特拉亚卡潘老城",
@@ -876,10 +1333,26 @@
         "route": [
           "从镇中心出发",
           "经过圣若翰洗者教堂前庭",
-          "步行走向分布着陶艺店和礼拜堂的街巷"
+          "步行走向分布着陶艺店和礼拜堂的街巷",
+          "换一条街回广场，看看房屋之间露出的山丘景色有何变化。"
         ],
         "photo": "在镇中心街上取景，将屋顶和背景山丘一同拍入。",
-        "advice": "遇到节庆时按现场安排调整线路，进入礼拜堂前先了解开放情况。"
+        "advice": "遇到节庆时按现场安排调整线路，进入礼拜堂前先了解开放情况。",
+        "about": "以圣若翰洗者教堂建筑群为参照。从前庭转入一条街区小路，沿途看礼拜堂、陶艺商铺和远处山丘怎样改变街景。",
+        "faq": {
+          "q": "只想走走老城，该从哪里开始？",
+          "a": "先到主广场，以圣若翰洗者教堂找方向，再挑一条有陶器店的街走一圈，最后回到广场。"
+        }
+      }
+    },
+    "mapName": "Plaza de la Constitución Tlayacapan",
+    "coordinates": "18.956371,-98.983655",
+    "extraPhoto": {
+      "asset": "https://atlasturistico.morelos.gob.mx/media/images/resources/gallery/2778592c-72cf-4792-bb7f-ebb4109916ff.webp",
+      "caption": {
+        "es": "Panorama del paisaje de Tlayacapan",
+        "en": "Panorama of the Tlayacapan landscape",
+        "zh": "特拉亚卡潘周边地貌全景"
       }
     }
   },
@@ -902,10 +1375,16 @@
         "route": [
           "Empieza en la plaza principal",
           "Camina hacia los edificios religiosos del centro",
-          "Termina en un comedor local antes de salir hacia Xochicalco"
+          "Termina en un comedor local antes de salir hacia Xochicalco",
+          "Recorre el borde sombreado de la plaza antes de tomar el vehículo hacia la siguiente parada."
         ],
         "photo": "Incluye la plaza y la fachada en una toma desde el espacio público.",
-        "advice": "Deja la zona arqueológica de Xochicalco como otra parada, con su propio traslado."
+        "advice": "Deja la zona arqueológica de Xochicalco como otra parada, con su propio traslado.",
+        "about": "Recorre el borde de la plaza y observa cómo el espacio público reúne comercio, templo y lugares de reunión a escala peatonal. La tradición regional de la caña de azúcar aporta contexto a las haciendas de los alrededores.",
+        "faq": {
+          "q": "¿Puedo ir a Xochicalco a pie desde la plaza?",
+          "a": "Organiza un traslado por carretera y busca el acceso oficial de la zona arqueológica. Para el paseo a pie, concentra la visita en la plaza y las calles del centro."
+        }
       },
       "en": {
         "title": "Xochitepec Historic Centre",
@@ -915,10 +1394,16 @@
         "route": [
           "Start at the main plaza",
           "Walk over to the centre’s religious buildings",
-          "Finish at a local dining room before heading toward Xochicalco"
+          "Finish at a local dining room before heading toward Xochicalco",
+          "Walk the shaded edge of the square before taking transport to your next stop."
         ],
         "photo": "Frame the plaza and church façade from a public viewpoint.",
-        "advice": "Give Xochicalco its own stop and allow time for the drive."
+        "advice": "Give Xochicalco its own stop and allow time for the drive.",
+        "about": "Walk the edge of the plaza to see how shops, church and gathering places fit together at walking scale. The regional tradition of sugar cane helps put the surrounding haciendas in context.",
+        "faq": {
+          "q": "Can I walk to Xochicalco from the plaza?",
+          "a": "Arrange road transport and use the official archaeological site entrance. For the walking part of your visit, focus on the plaza and the streets of central Xochitepec."
+        }
       },
       "zh": {
         "title": "索奇特佩克老城",
@@ -928,10 +1413,26 @@
         "route": [
           "从镇中心广场起步",
           "步行前往老城宗教建筑",
-          "去索奇卡尔科之前先在当地餐馆吃饭"
+          "去索奇卡尔科之前先在当地餐馆吃饭",
+          "乘车前往下一站前，沿广场边有树荫的一侧再走一段。"
         ],
         "photo": "站在公共区域，把广场和教堂立面同时纳入取景。",
-        "advice": "索奇卡尔科考古区可以单独安排一站，记得预留车程。"
+        "advice": "索奇卡尔科考古区可以单独安排一站，记得预留车程。",
+        "about": "沿广场边缘走一圈，看商铺、教堂与居民聚会的场所在步行范围内如何连在一起。当地早期的甘蔗种植也有助于理解周围庄园的历史。",
+        "faq": {
+          "q": "可以从广场步行到索奇卡尔科吗？",
+          "a": "前往考古区请安排公路交通，找准其正式入口。步行游览可以集中在索奇特佩克的广场和中心街道。"
+        }
+      }
+    },
+    "mapName": "Zócalo de Xochitepec",
+    "coordinates": "18.781968,-99.230997",
+    "extraPhoto": {
+      "asset": "https://atlasturistico.morelos.gob.mx/media/images/resources/gallery/d741795e-5ad7-401c-ae5e-ff2638dccce2.webp",
+      "caption": {
+        "es": "Templo en el centro de Xochitepec",
+        "en": "Church in central Xochitepec",
+        "zh": "索奇特佩克镇中心的教堂"
       }
     }
   },
@@ -954,10 +1455,16 @@
         "route": [
           "Llega a la entrada señalizada del balneario",
           "Ubica vestidores y el área acuática elegida",
-          "Termina con un paseo por las zonas verdes abiertas"
+          "Termina con un paseo por las zonas verdes abiertas",
+          "Deja tiempo para secarte y cambiarte antes de salir hacia el centro de Tlaltizapán."
         ],
         "photo": "Usa los caminos junto al lago para encuadrar el agua y la vegetación.",
-        "advice": "Lleva una muda seca y revisa cuáles actividades se pagan por separado."
+        "advice": "Lleva una muda seca y revisa cuáles actividades se pagan por separado.",
+        "about": "El manantial da al balneario su rasgo principal: agua fresca en un recinto con albercas, chapoteaderos y un lago. Observa cómo se reparten las instalaciones, con las zonas verdes como descanso entre actividades.",
+        "faq": {
+          "q": "¿Dónde conviene instalarse con niños pequeños?",
+          "a": "Localiza primero el área de chapoteo y comprueba sus reglas. Elige un punto de reunión reconocible cerca del camino y mantén supervisión activa junto al agua."
+        }
       },
       "en": {
         "title": "Santa Isabel Water Park",
@@ -967,10 +1474,16 @@
         "route": [
           "Use the signed water park entrance",
           "Find the changing rooms and your chosen pool area",
-          "Finish with a walk around the open lawns"
+          "Finish with a walk around the open lawns",
+          "Allow time to dry off and change before heading to central Tlaltizapán."
         ],
         "photo": "Frame the water and greenery from the paths near the lake.",
-        "advice": "Bring a dry change of clothes and check which activities cost extra."
+        "advice": "Bring a dry change of clothes and check which activities cost extra.",
+        "about": "Spring water gives the park its character: cool water in grounds with pools, paddling areas and a lake. Notice how the facilities are laid out, with lawns providing a place to rest between activities.",
+        "faq": {
+          "q": "Where should families with small children set up?",
+          "a": "Locate the paddling area and read its rules first. Choose a clear meeting point near a path and keep active supervision by the water."
+        }
       },
       "zh": {
         "title": "圣伊莎贝尔泉水乐园",
@@ -980,10 +1493,26 @@
         "route": [
           "从有标识的乐园入口进入",
           "找到更衣区和准备使用的泳池",
-          "最后到开放草地散步"
+          "最后到开放草地散步",
+          "去特拉尔蒂萨潘镇中心前，留出擦干和更衣时间。"
         ],
         "photo": "在湖边步道拍摄水面与植被。",
-        "advice": "带一套干衣服，并提前看看哪些活动需另付费。"
+        "advice": "带一套干衣服，并提前看看哪些活动需另付费。",
+        "about": "乐园的特色来自清凉泉水，园内分设游泳池、浅水嬉戏区和湖泊。先看清设施布局，玩累时可在连接各区域的草地一带休息。",
+        "faq": {
+          "q": "带小孩适合在哪里停留？",
+          "a": "先找到浅水嬉戏区，读清规则。选步道旁容易辨认的位置集合，在水边始终照看孩子。"
+        }
+      }
+    },
+    "mapName": "Balneario Santa Isabel",
+    "coordinates": "18.734,-99.114",
+    "extraPhoto": {
+      "asset": "https://atlasturistico.morelos.gob.mx/media/images/resources/gallery/cd7ac188-41c0-4ba3-98c5-35d8895d3eec.webp",
+      "caption": {
+        "es": "Edificación del balneario Santa Isabel",
+        "en": "Building at Santa Isabel Water Park",
+        "zh": "圣伊莎贝尔泉水乐园内的建筑"
       }
     }
   },
@@ -1006,10 +1535,16 @@
         "route": [
           "Dirígete al acceso de Hurricane Harbor en Oaxtepec",
           "Revisa el mapa en la entrada y acuerda un punto de encuentro",
-          "Alterna las atracciones de agua con descansos a la sombra"
+          "Alterna las atracciones de agua con descansos a la sombra",
+          "Reúne al grupo en el punto acordado antes de pasar por vestidores y salir."
         ],
         "photo": "Desde un corredor habilitado, encuadra los toboganes completos sin bloquear el paso.",
-        "advice": "Consulta el calendario y revisa los requisitos de estatura antes de comprar."
+        "advice": "Consulta el calendario y revisa los requisitos de estatura antes de comprar.",
+        "about": "El parque distribuye las atracciones en áreas con ritmos distintos: estructuras de toboganes, piscinas y espacios infantiles. Con el plano de entrada, agrupa las actividades por sector para reducir los cruces del recinto.",
+        "faq": {
+          "q": "¿Cómo planifico la visita si el grupo tiene estaturas distintas?",
+          "a": "Consulta los requisitos de los juegos antes de hacer fila. Identifica una zona abierta para reagruparte y alterna las actividades que todos pueden compartir con los toboganes para quienes cumplen los requisitos."
+        }
       },
       "en": {
         "title": "Hurricane Harbor Oaxtepec",
@@ -1019,10 +1554,16 @@
         "route": [
           "Head to the Hurricane Harbor entrance in Oaxtepec",
           "Check the public map and pick a meeting point",
-          "Alternate water attractions with breaks in the shade"
+          "Alternate water attractions with breaks in the shade",
+          "Meet at your chosen spot before using the changing rooms and heading out."
         ],
         "photo": "Use a public walkway to frame the complete slides while keeping the path clear.",
-        "advice": "Check the opening calendar and height requirements before booking."
+        "advice": "Check the opening calendar and height requirements before booking.",
+        "about": "The park groups attractions with different rhythms: slide structures, pools and children’s areas. Use the entrance map to group activities by sector and cut down on walks across the grounds.",
+        "faq": {
+          "q": "How should I plan for a group with different heights?",
+          "a": "Read ride requirements before queuing. Pick an open place to meet and alternate shared activities with slides for those who meet the requirements."
+        }
       },
       "zh": {
         "title": "瓦斯特佩克飓风港水上乐园",
@@ -1032,10 +1573,26 @@
         "route": [
           "前往瓦斯特佩克飓风港专用入口",
           "查看导览图并和同行者约好集合点",
-          "玩过水上设施后找阴凉处休息"
+          "玩过水上设施后找阴凉处休息",
+          "到约好的地点集合，再去更衣区换衣并离园。"
         ],
         "photo": "从开放走道拍下整条滑道，给行人留出通道。",
-        "advice": "购票前查看开园日历与项目身高要求。"
+        "advice": "购票前查看开园日历与项目身高要求。",
+        "about": "园区按滑道区、泳池和儿童戏水区分布，各区适合的活动不同。进场后先看导览图，按区域串起想玩的项目，减少在园内来回走动。",
+        "faq": {
+          "q": "同行者身高不同，怎么玩更顺？",
+          "a": "排队前先看项目的身高要求。约好一处开放的集合点，穿插安排大家都能参加的活动和符合条件的人可以玩的滑道。"
+        }
+      }
+    },
+    "mapName": "Six Flags Hurricane Harbor Oaxtepec",
+    "coordinates": "18.9,-98.979",
+    "extraPhoto": {
+      "asset": "https://atlasturistico.morelos.gob.mx/media/images/resources/gallery/5558b5c4-5f24-49e6-aeaa-2902b7a0d912.webp",
+      "caption": {
+        "es": "Canal acuático del parque de Oaxtepec",
+        "en": "Water channel at the Oaxtepec park",
+        "zh": "瓦斯特佩克水上乐园的水道"
       }
     }
   },
@@ -1058,10 +1615,16 @@
         "route": [
           "Empieza en el centro de Tlaltizapán",
           "Continúa por el antiguo cuartel si está abierto",
-          "Termina en la plaza o en un comedor del pueblo"
+          "Termina en la plaza o en un comedor del pueblo",
+          "Si vas a continuar a Santa Isabel, regresa al punto de recogida en el centro y abre la ficha del balneario para el traslado."
         ],
         "photo": "Encuadra el exterior del antiguo cuartel desde la vía pública.",
-        "advice": "Si quieres visitar un balneario después, programa el traslado y la entrada por separado."
+        "advice": "Si quieres visitar un balneario después, programa el traslado y la entrada por separado.",
+        "about": "El antiguo cuartel ayuda a situar la historia zapatista en el trazado del pueblo. Entre el museo y la plaza se aprecia el vínculo entre la memoria revolucionaria y los espacios que todavía forman parte de la vida cotidiana.",
+        "faq": {
+          "q": "¿Qué recorrido hago si encuentro cerrado el museo?",
+          "a": "Empieza en la plaza, camina hasta la fachada del antiguo cuartel y vuelve por el centro. El exterior y las calles permiten situar el episodio histórico antes de una futura visita a las salas."
+        }
       },
       "en": {
         "title": "Tlaltizapán de Zapata Historic Centre",
@@ -1071,10 +1634,16 @@
         "route": [
           "Start in central Tlaltizapán",
           "Visit the former headquarters if open",
-          "Finish in the plaza or at a local dining room"
+          "Finish in the plaza or at a local dining room",
+          "If continuing to Santa Isabel, return to your central pickup point and open the water park’s own map listing for the drive."
         ],
         "photo": "Frame the outside of the former headquarters from the public street.",
-        "advice": "If adding a water park, allow for a separate drive and entrance."
+        "advice": "If adding a water park, allow for a separate drive and entrance.",
+        "about": "The former headquarters places Zapatista history within the town’s streets. Between museum and square, see how revolutionary memory connects with places still used in everyday life.",
+        "faq": {
+          "q": "What can I see if the museum is closed?",
+          "a": "Start in the square, walk to the former headquarters façade and return through the centre. The exterior and surrounding streets put the history in context for a later museum visit."
+        }
       },
       "zh": {
         "title": "特拉尔蒂萨潘·德萨帕塔老城",
@@ -1084,10 +1653,26 @@
         "route": [
           "从特拉尔蒂萨潘镇中心出发",
           "若旧司令部开放，可入内参观",
-          "最后回到广场或在镇内用餐"
+          "最后回到广场或在镇内用餐",
+          "若继续去圣伊莎贝尔，回镇中心的接送点，打开水上乐园自己的地图地点再出发。"
         ],
         "photo": "从公共街道拍摄旧司令部外观。",
-        "advice": "若随后前往水上乐园，单独安排车程与门票。"
+        "advice": "若随后前往水上乐园，单独安排车程与门票。",
+        "about": "旧司令部让游客在小镇的街道上找到萨帕塔革命历史的具体位置。走在博物馆和广场之间，可以看到这段记忆如何与居民今天的生活空间相连。",
+        "faq": {
+          "q": "博物馆关门时可以怎么走？",
+          "a": "从广场出发，走到旧司令部外看立面，再从镇中心返回。先借助建筑外观和街道理解这段历史，开放时再进展厅。"
+        }
+      }
+    },
+    "mapName": "Zócalo de Tlaltizapán de Zapata",
+    "coordinates": "18.683611,-99.117868",
+    "extraPhoto": {
+      "asset": "https://atlasturistico.morelos.gob.mx/media/images/resources/gallery/d89fc59e-a28c-473a-a89d-a4f3e19c50a1.webp",
+      "caption": {
+        "es": "Edificio iluminado en el centro de Tlaltizapán",
+        "en": "Illuminated building in central Tlaltizapán",
+        "zh": "特拉尔蒂萨潘镇中心的建筑灯光"
       }
     }
   }
