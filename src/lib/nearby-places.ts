@@ -1,3 +1,5 @@
+import { REGIONAL_GUIDES } from './regional-guides';
+
 // Each image is taken from a source page that explicitly identifies the named landmark.
 type Localized = { title: string; subtitle: string; overview: string; highlights: string; walk: string; photo: string; advice: string };
 export type NearbyPlace = {
@@ -95,5 +97,6 @@ export const NEARBY_PLACES: NearbyPlace[] = [
       en: { title: 'Chapultepec Ecological Park, Cuernavaca', subtitle: 'Urban green paths and running water', overview: 'An urban nature park with shaded walks, mature trees and water features.', highlights: 'Terraced flowing water, greenery and an accessible urban landscape.', walk: 'Use the identified park entrance and signed walks, stopping at authorized water viewpoints.', photo: 'Frame the water cascades and plants from firm paths.', advice: 'This is not Mexico City’s Chapultepec and not Zempoala National Park; check current facilities.' },
       zh: { title: 'Cuernavaca Chapultepec 生态公园', subtitle: '城市绿地步道与流水景观', overview: '这处城市生态公园拥有浓荫步道、成熟树木以及小型流水和瀑布景观。', highlights: '观察层叠流水、树木和城市绿地环境。', walk: '从正式入口进入，沿有标识的园路参观，在允许停留的位置观看流水。', photo: '从稳固道路拍摄流水与植物，远离湿滑水边。', advice: '不是墨西哥城同名公园，也不是 Zempoala 国家公园，请核对开放设施。' }
     }
-  }
+  },
+  ...REGIONAL_GUIDES.map(({ place }) => place),
 ];

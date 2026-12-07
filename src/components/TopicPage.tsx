@@ -26,6 +26,13 @@ export default function TopicPage({ topic }: { topic: string }) {
     info: 'Visitor information', place: 'Location', access: 'Getting there', manager: 'Management', rating: 'Park reviews', reference: 'Google Maps snapshot · October 2026', source: 'CONANP information', map: 'Open Google Maps location',
   };
   const parkMap = 'https://maps.app.goo.gl/fZYMqK4G6o9FANmg8';
+  const isLake = topic === 'laguna-zempoala';
+  const rating = data.ratingValue || (isLake ? undefined : messages?.reviews?.ratingValue);
+  const reviewCount = data.reviewCount || (isLake ? undefined : messages?.reviews?.reviewCount);
+  const reviewMap = (isLake || data.ratingValue) && data.mapUrl ? data.mapUrl : parkMap;
+  const ratingSummary = rating && reviewCount ? `${rating} ★ · ${reviewCount}` : null;
+  const ratingSnapshot = ratingSummary ? `${ratingSummary} · ${data.ratingDate || labels.reference}` : null;
+
 
   const breadcrumbLd = {
     '@context': 'https://schema.org',
@@ -95,7 +102,7 @@ export default function TopicPage({ topic }: { topic: string }) {
             {data.subtitle}
           </p>
           {visit && <div className="flex flex-wrap gap-3 mb-8 items-center text-sm">
-            <span className="rounded-full px-4 py-2 font-semibold" style={{ background: 'var(--bg-tertiary)', color: 'var(--text-primary)' }}>{data.ratingValue || messages?.reviews?.ratingValue} ★ · {data.reviewCount || messages?.reviews?.reviewCount}</span>
+            <a href={reviewMap} target="_blank" rel="noopener noreferrer" className="rounded-full px-4 py-2 font-semibold" style={{ background: 'var(--bg-tertiary)', color: 'var(--text-primary)' }}>{ratingSummary || 'Google Maps'}</a>
             <span className="rounded-full px-4 py-2" style={{ background: 'var(--bg-tertiary)', color: 'var(--text-secondary)' }}>{visit.hoursTitle}: {visit.hours}</span>
             <a href={data.mapUrl || parkMap} target="_blank" rel="noopener noreferrer" className="rounded-full px-4 py-2 text-white font-semibold" style={{ background: 'var(--accent)' }}>{data.mapLabel || labels.map}</a>
           </div>}
@@ -140,7 +147,7 @@ export default function TopicPage({ topic }: { topic: string }) {
               <div><dt className="font-semibold mb-1">{labels.place}</dt><dd style={{ color: 'var(--text-secondary)' }}>{data.location || 'Parque Nacional Lagunas de Zempoala · Huitzilac / Ocuilan, México'}</dd></div>
               <div><dt className="font-semibold mb-1">{labels.access}</dt><dd style={{ color: 'var(--text-secondary)' }}>{data.access || messages?.topics?.['como-llegar']?.subtitle}</dd></div>
               <div><dt className="font-semibold mb-1">{labels.manager}</dt><dd style={{ color: 'var(--text-secondary)' }}>{data.manager || 'Comisión Nacional de Áreas Naturales Protegidas (CONANP)'} · <a className="underline" href={data.managerUrl || 'https://descubreanp.conanp.gob.mx/es/conanp/ANP?suri=97'} target="_blank" rel="noopener noreferrer">{data.manager ? data.managerLinkLabel || labels.source : labels.source}</a></dd></div>
-              <div><dt className="font-semibold mb-1">{data.ratingLabel || labels.rating}</dt><dd style={{ color: 'var(--text-secondary)' }}>{data.ratingValue || messages?.reviews?.ratingValue} ★ · {data.reviewCount || messages?.reviews?.reviewCount} · {data.ratingDate || labels.reference}<div><a className="underline" href={data.mapUrl || parkMap} target="_blank" rel="noopener noreferrer">Google Maps</a></div></dd></div>
+              <div><dt className="font-semibold mb-1">{data.ratingLabel || (isLake ? 'Google Maps' : labels.rating)}</dt><dd style={{ color: 'var(--text-secondary)' }}>{ratingSnapshot ?? null}<div><a className="underline" href={reviewMap} target="_blank" rel="noopener noreferrer">Google Maps</a></div></dd></div>
             </dl>
           </section>
 
@@ -176,7 +183,7 @@ export default function TopicPage({ topic }: { topic: string }) {
 
           {visit && <div className="space-y-10 mb-12">
             <section><h2 className="font-display text-2xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>{visit.stayTitle}</h2><p className="leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{visit.stay}</p></section>
-            <section><h2 className="font-display text-2xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>{visit.reviewsTitle}</h2><p className="leading-relaxed mb-3" style={{ color: 'var(--text-secondary)' }}>{visit.reviewsText}</p><p className="text-sm" style={{ color: 'var(--text-muted)' }}>{data.ratingValue || messages?.reviews?.ratingValue} ★ · {data.reviewCount || messages?.reviews?.reviewCount} · {data.ratingDate || labels.reference}</p><a className="underline text-sm" href={data.mapUrl || parkMap} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)' }}>Google Maps</a></section>
+            <section><h2 className="font-display text-2xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>{visit.reviewsTitle}</h2><p className="leading-relaxed mb-3" style={{ color: 'var(--text-secondary)' }}>{visit.reviewsText}</p><p className="text-sm" style={{ color: 'var(--text-muted)' }}>{ratingSnapshot ?? null}</p><a className="underline text-sm" href={data.mapUrl || parkMap} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)' }}>Google Maps</a></section>
             <section className="rounded-2xl p-6" style={{ background: 'var(--bg-tertiary)', border: '1px solid var(--border-color)' }}><h2 className="font-display text-2xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>{visit.directionsTitle}</h2><p className="mb-4" style={{ color: 'var(--text-secondary)' }}>{visit.address}</p><a className="underline font-semibold" href={data.mapUrl || parkMap} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)' }}>{data.mapLabel || labels.map}</a></section>
           </div>}
 

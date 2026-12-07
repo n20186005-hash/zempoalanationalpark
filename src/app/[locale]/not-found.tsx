@@ -1,23 +1,8 @@
-import type { Metadata } from 'next';
+import { getLocale, getTranslations } from 'next-intl/server';
 
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ locale: string }>;
-}): Promise<Metadata> {
-  const { locale } = await params;
-  const messages = (await import(`@/messages/${locale}.json`)).default as any;
-  return { title: messages.notFound?.title || '404' };
-}
-
-export default async function LocaleNotFound({
-  params,
-}: {
-  params: Promise<{ locale: string }>;
-}) {
-  const { locale } = await params;
-  const messages = (await import(`@/messages/${locale}.json`)).default as any;
-  const nf = messages.notFound || {};
+export default async function LocaleNotFound() {
+  const locale = await getLocale();
+  const t = await getTranslations('notFound');
   const homeHref = `/${locale}`;
 
   return (
@@ -27,15 +12,15 @@ export default async function LocaleNotFound({
           404
         </p>
         <h1 className="font-display text-2xl sm:text-3xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>
-          {nf.title || '404'}
+          {t('title')}
         </h1>
-        <p className="mb-8" style={{ color: 'var(--text-secondary)' }}>{nf.text || ''}</p>
+        <p className="mb-8" style={{ color: 'var(--text-secondary)' }}>{t('text')}</p>
         <a
           href={homeHref}
           className="inline-block px-6 py-2.5 rounded-full text-sm font-medium text-white transition-colors"
           style={{ background: 'var(--accent)' }}
         >
-          {nf.home || ''}
+          {t('home')}
         </a>
       </div>
     </div>
