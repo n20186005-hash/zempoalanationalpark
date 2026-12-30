@@ -31,6 +31,12 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
+  // Map pages must never use cached HTML or the legacy homepage fallback.
+  if (/^\/(?:es|en|zh)\/travel-map(?:\/|\.html|\/index\.html)?$/.test(url.pathname)) {
+    event.respondWith(fetch(request, { cache: 'no-store' }));
+    return;
+  }
+
   // Navigation requests: network-first, fall back to the cached page when offline
   if (request.mode === 'navigate') {
     event.respondWith(

@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/privacy-policy',
     '/terms-of-service',
     '/cookie-settings',
+    '/travel-map',
     '/como-llegar',
     '/precios-y-horarios',
     '/fotos',

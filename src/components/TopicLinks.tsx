@@ -37,6 +37,9 @@ export default function TopicLinks({ places }: { places: NearbyCard[] }) {
           {t('guidesTitle')}
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <a href={`/${locale}/travel-map`} className="rounded-2xl p-5 text-base font-semibold transition-all hover:-translate-y-0.5" style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)', boxShadow: 'var(--card-shadow)', color: 'var(--text-primary)' }}>
+            {locale === 'zh' ? '五条主题路线地图' : locale === 'en' ? 'Map of five themed routes' : 'Mapa de cinco rutas temáticas'}
+          </a>
           {topics.map((tp) => (
             <a
               key={tp.key}

@@ -1,0 +1,377 @@
+{
+  "copy": {
+    "es": {
+      "title": "Lagunas de Zempoala y Morelos en cinco rutas",
+      "description": "Elige una ruta por el bosque, la laguna o los pueblos de Morelos. Consulta el mapa, los accesos y el transporte de regreso.",
+      "intro": "Elige una salida por día. Para caminar sin coche, empieza en Cuernavaca. Para ver el lago, sube desde Huitzilac. Los tiempos son márgenes de planificación desde la primera parada. Suma el viaje desde tu alojamiento.",
+      "map": "Esquema regional y orden de visitas · sin escala",
+      "tips": "Antes de salir",
+      "road": "Desde CDMX toma la 95 o la autopista hacia Cuernavaca. En Huitzilac sigue hacia Toluca hasta el km 14.5. CONANP menciona Pullman de Morelos desde Taxqueña y Flecha Roja desde la central Estrella Blanca de Cuernavaca. Confirma parada, último tramo y regreso con el operador.",
+      "kit": "En otoño e invierno lleva abrigo. Descarga el mapa, guarda copias de documentos y seguro, lleva pesos y confirma si aceptan tarjeta. No alimentes a la fauna. Emergencias en México: 911.",
+      "faq": "Preguntas frecuentes",
+      "q1": "¿Puedo ir al parque entre semana?",
+      "a1": "CONANP publica sábados, domingos y festivos de 9:00 a 18:00. Confirma avisos y cuota antes de salir. Para un día hábil normal elige la ruta urbana si abren los museos.",
+      "q2": "¿Se puede nadar o recorrer las siete lagunas?",
+      "a2": "Está prohibido nadar. Quédate fuera del agua. El nivel cambia y las siete lagunas no forman un circuito público. Respeta la zona habilitada.",
+      "q3": "¿Hace falta contratar un tour?",
+      "a3": "Puedes organizar estos recorridos por tu cuenta. El parque cobra entrada. Para senderos consulta las condiciones locales y para el mirador del exconvento reserva con el INAH.",
+      "q4": "¿Qué recorto si llueve con niños?",
+      "a4": "Empieza directamente en el museo de arte popular y comprueba las salas de Juan Soriano antes de pedir el taxi. Deja el jardín para otro día.",
+      "home": "Inicio",
+      "rules": "Reglas del parque",
+      "travel": "Acceso y tarifas",
+      "notice": "Sólo en la zona de uso público. Confirma la apertura con CONANP y permanece en tierra firme. Está prohibido nadar."
+    },
+    "en": {
+      "title": "Lagunas de Zempoala and Morelos in five routes",
+      "description": "Choose a forest walk, a lake visit or a day in Morelos. Check the route map, entry rules and return transport.",
+      "intro": "Pick one outing per day. For a car-free walk start in Cuernavaca. For the lake head up from Huitzilac. Times are planning allowances from the first stop. Add travel from your accommodation.",
+      "map": "Regional sketch and stop order · not to scale",
+      "tips": "Before you set out",
+      "road": "From Mexico City take Highway 95 or the motorway towards Cuernavaca. In Huitzilac follow signs towards Toluca to km 14.5. CONANP lists Pullman de Morelos from Taxqueña and Flecha Roja from Cuernavaca’s Estrella Blanca terminal. Verify the stop, final connection and return with the operator.",
+      "kit": "Bring layers in autumn and winter. Save offline maps and copies of ID and insurance. Carry pesos and check whether cards are accepted. Never feed wildlife. Mexico emergency number: 911.",
+      "faq": "Common questions",
+      "q1": "Can I visit on a weekday?",
+      "a1": "CONANP lists Saturdays, Sundays and holidays from 09:00 to 18:00. Check closures and fees before leaving. On ordinary weekdays try the city walk if museums are open.",
+      "q2": "Can I swim or visit all seven lagoons?",
+      "a2": "Swimming is prohibited. Stay out of the water. Water levels vary and the seven lagoons do not form a public circuit. Stay in the designated area.",
+      "q3": "Do I need a tour?",
+      "a3": "Plan independently and budget for park admission. Ask about trail requirements locally and reserve the convent lookout with INAH.",
+      "q4": "What can we skip with children in the rain?",
+      "a4": "Start at the folk art museum and check Juan Soriano’s indoor galleries before calling a taxi. Save the garden for another day.",
+      "home": "Home",
+      "rules": "Park rules",
+      "travel": "Access and fees",
+      "notice": "Use the public zone only. Confirm opening with CONANP and stay on dry land. Swimming is prohibited."
+    },
+    "zh": {
+      "title": "森波阿拉湖群与莫雷洛斯州五线地图",
+      "description": "从森波阿拉湖群到莫雷洛斯州小镇，按地图选择人文、生态、湖景、亲子或乡野路线，提前查好开放日、接驳和返程。",
+      "intro": "每天挑一条。无车慢走选库埃纳瓦卡，看湖从惠齐拉克上山。各段时间是从首站起算的行程预算，另加住宿地往返时间。",
+      "map": "区域方位与到访顺序示意 · 非等比例",
+      "tips": "出发前",
+      "road": "从墨西哥城沿 95 号公路或高速往库埃纳瓦卡，到惠齐拉克转往托卢卡方向，留意 14.5 公里处。CONANP 列有 Taxqueña 出发的 Pullman de Morelos，以及库埃纳瓦卡 Estrella Blanca 车站出发的 Flecha Roja。向运营方核实下车点、末段接驳及返程。",
+      "kit": "秋冬带保暖层。离线保存地图、证件和保险副本。备好比索现金，先问能否刷卡。不投喂野生动物。墨西哥紧急电话 911。",
+      "faq": "常见问题",
+      "q1": "工作日能进公园吗？",
+      "a1": "CONANP 游客页列出周六、周日和节假日 9:00–18:00。行前查临时关闭通知和费用。普通工作日可在博物馆开放时改走人文线。",
+      "q2": "能游泳或串游七湖吗？",
+      "a2": "禁止游泳，请勿下水。水位会变，七湖没有贯通的公共游线，只在开放区域活动。",
+      "q3": "必须报团吗？",
+      "a3": "可自行安排，国家公园收取门票。步道要求现场确认，修道院观景台需向 INAH 预约。",
+      "q4": "带孩子遇雨怎么缩短？",
+      "a4": "从民间艺术博物馆开始，确认索里亚诺馆的室内展厅开放再叫车。花园留到晴天。",
+      "home": "首页",
+      "rules": "公园规定",
+      "travel": "交通与收费",
+      "notice": "仅进入公众开放区。行前向 CONANP 确认开放情况，游览全程留在岸上，禁止游泳。"
+    }
+  },
+  "routes": [
+    {
+      "title": {
+        "es": "Cuernavaca a pie",
+        "en": "Walking Cuernavaca",
+        "zh": "人文 · 库埃纳瓦卡老城"
+      },
+      "duration": {
+        "es": "3–4 h",
+        "en": "3–4 hr",
+        "zh": "3–4 小时"
+      },
+      "intro": {
+        "es": "Del atrio a la plaza. Si hay misa, mira la fachada desde fuera y guarda tiempo para el museo del palacio.",
+        "en": "Walk from the cathedral courtyard to the square. During Mass, stay outside and save time for the palace museum.",
+        "zh": "从教堂庭院走向广场。遇到弥撒就在外面欣赏立面，把时间留给宫殿博物馆。"
+      },
+      "stops": [
+        {
+          "path": "/nearby/catedral-cuernavaca",
+          "min": "25–35",
+          "name": {
+            "es": "Catedral",
+            "en": "Cathedral",
+            "zh": "主教座堂"
+          },
+          "detail": {
+            "es": "Empieza por Hidalgo en la mañana. Entra sólo si el culto lo permite.",
+            "en": "Start on Hidalgo in the morning. Enter only when services allow.",
+            "zh": "上午从 Hidalgo 街开始，礼拜期间按教堂安排决定能否入内。"
+          }
+        },
+        {
+          "path": "/nearby/museo-robert-brady",
+          "min": "45–60",
+          "name": {
+            "es": "Museo Robert Brady",
+            "en": "Robert Brady Museum",
+            "zh": "罗伯特·布雷迪博物馆"
+          },
+          "detail": {
+            "es": "Camina 5–10 min a Netzahualcóyotl a media mañana. Confirma la tarifa de la casa museo antes de entrar.",
+            "en": "Walk 5–10 min to Netzahualcóyotl midmorning. Check admission before touring the house museum.",
+            "zh": "上午稍晚步行 5–10 分钟到 Netzahualcóyotl 街，先问故居门票，再看室内陈设。"
+          }
+        },
+        {
+          "path": "/nearby/palacio-de-cortes",
+          "min": "60–90",
+          "name": {
+            "es": "Palacio de Cortés",
+            "en": "Palace of Cortés",
+            "zh": "科尔特斯宫"
+          },
+          "detail": {
+            "es": "Al mediodía camina 10–15 min al Jardín Juárez. Revisa la taquilla del INAH y deja el mural para el final si está abierto.",
+            "en": "Around noon walk 10–15 min to Jardín Juárez. Check INAH ticketing and finish with the mural if accessible.",
+            "zh": "中午步行 10–15 分钟到 Jardín Juárez，在 INAH 售票处确认票价。壁画区开放时留到最后看。"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Bosque de Zempoala",
+        "en": "Zempoala forest",
+        "zh": "生态 · 森林观察"
+      },
+      "duration": {
+        "es": "2–3 h",
+        "en": "2–3 hr",
+        "zh": "2–3 小时"
+      },
+      "intro": {
+        "es": "Para observar aves sin perseguirlas. Pide un trayecto corto de ida y vuelta desde el módulo. Si baja la niebla, regresa por el mismo sendero.",
+        "en": "For birdwatchers. Ask at the information point for a short out-and-back walk. Retrace your steps if fog rolls in.",
+        "zh": "适合观鸟。先问清短程往返走法，起雾就原路返回。停下来听鸟鸣，避免追逐。"
+      },
+      "stops": [
+        {
+          "path": "/precios-y-horarios",
+          "min": "15–25",
+          "name": {
+            "es": "Módulo de información",
+            "en": "Information point",
+            "zh": "公园咨询点"
+          },
+          "detail": {
+            "es": "Al abrir, acredita descuentos en la entrada y pregunta qué sendero y mirador se permiten hoy.",
+            "en": "At opening, show proof of discounts at entry and ask which trail and lookout are open.",
+            "zh": "开园时在入口出示优惠证明，到咨询点确认当天开放的步道和观景台。"
+          }
+        },
+        {
+          "path": "/que-hacer",
+          "min": "35–50",
+          "name": {
+            "es": "Sendero interpretativo",
+            "en": "Interpretive trail",
+            "zh": "自然解说步道"
+          },
+          "detail": {
+            "es": "Por la mañana reserva 10–15 min a pie hasta el inicio indicado. Pregunta si se exige guía antes de seguir.",
+            "en": "In the morning allow 10–15 min to walk to the indicated trailhead. Ask whether a guide is required.",
+            "zh": "上午留 10–15 分钟步行到工作人员指明的起点。确认是否需要向导，再沿途观察林下植物。"
+          }
+        },
+        {
+          "path": "/fotos",
+          "min": "15–25",
+          "name": {
+            "es": "Mirador habilitado",
+            "en": "Open lookout",
+            "zh": "开放观景台"
+          },
+          "detail": {
+            "es": "Antes de comer, deja 15–25 min a pie sólo si hay conexión autorizada. Si está cerrado, vuelve al módulo. Reserva 40 min para regresar.",
+            "en": "Before lunch allow 15–25 min on foot only if a connecting path is approved. Skip a closed lookout. Keep 40 min for the return.",
+            "zh": "午餐前仅在有获准通道时再留 15–25 分钟步行。观景台关闭就折返，回咨询点预留 40 分钟。"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "De Huitzilac al agua",
+        "en": "Huitzilac to the lake",
+        "zh": "湖景 · 从惠齐拉克到主湖"
+      },
+      "duration": {
+        "es": "3–4 h",
+        "en": "3–4 hr",
+        "zh": "3–4 小时"
+      },
+      "intro": {
+        "es": "Para fotografiar reflejos desde tierra. Acuerda el regreso a Huitzilac antes de subir y deja una hora para volver. Evita la carretera a pie.",
+        "en": "Photograph reflections from dry land. Arrange the ride back to Huitzilac before climbing and keep an hour for the return. Avoid walking the highway.",
+        "zh": "适合从陆地拍倒影。上山前约好回惠齐拉克的车，返程留一小时。不要沿公路步行。"
+      },
+      "stops": [
+        {
+          "path": "/parroquia-san-juan-bautista-huitzilac",
+          "min": "20–30",
+          "name": {
+            "es": "San Juan Bautista",
+            "en": "San Juan Bautista Parish",
+            "zh": "圣若翰堂"
+          },
+          "detail": {
+            "es": "Por la mañana empieza en el centro de Huitzilac. Observa el exterior sin reserva y respeta las ceremonias.",
+            "en": "Begin in central Huitzilac in the morning. No booking for the street view. Respect services.",
+            "zh": "上午从惠齐拉克镇中心出发，街上看外观无需预约，避开宗教仪式。"
+          }
+        },
+        {
+          "path": "/desde-huitzilac",
+          "min": "15–25",
+          "name": {
+            "es": "Acceso del km 14.5",
+            "en": "Km 14.5 entrance",
+            "zh": "14.5 公里入口"
+          },
+          "detail": {
+            "es": "A media mañana calcula 30–45 min en coche rumbo a Toluca. Confirma cuota y límites de acceso antes de estacionar.",
+            "en": "Midmorning allow 30–45 min by car towards Toluca. Check fees and access limits before parking.",
+            "zh": "上午稍晚往托卢卡方向开车，预留 30–45 分钟。停车前确认费用和可进入范围。"
+          }
+        },
+        {
+          "path": "/laguna-zempoala",
+          "min": "40–60",
+          "name": {
+            "es": "Laguna de Zempoala",
+            "en": "Laguna de Zempoala",
+            "zh": "森波阿拉主湖"
+          },
+          "detail": {
+            "es": "Antes del mediodía deja 10–20 min a pie desde el estacionamiento. Usa sólo la orilla autorizada con acceso vigente. Regresa por el mismo camino.",
+            "en": "Before noon allow 10–20 min on foot from parking. With valid admission, stay on the permitted bank and walk back the same way.",
+            "zh": "中午前从停车区预留 10–20 分钟步行。持有效入园凭证，仅到获准岸段，沿原路返回。"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Jardines en familia",
+        "en": "Family gardens and art",
+        "zh": "亲子 · 花园与艺术"
+      },
+      "duration": {
+        "es": "4–5 h",
+        "en": "4–5 hr",
+        "zh": "4–5 小时"
+      },
+      "intro": {
+        "es": "En Cuernavaca, elijan una forma que buscar en hojas, artesanías y esculturas. Si se cansan, coman en el centro y omitan el taxi.",
+        "en": "In Cuernavaca pick a shape to spot in leaves, crafts and sculptures. If children tire, eat downtown and skip the taxi.",
+        "zh": "在库埃纳瓦卡，和孩子挑一个形状，在树叶、手工艺和雕塑里找它。累了就在市中心吃饭，省去打车一段。"
+      },
+      "stops": [
+        {
+          "path": "/nearby/jardin-borda-cuernavaca",
+          "min": "50–70",
+          "name": {
+            "es": "Jardín Borda",
+            "en": "Borda Garden",
+            "zh": "博尔达花园"
+          },
+          "detail": {
+            "es": "Empieza por Av. Morelos al abrir. Pregunta en taquilla por el acceso al jardín y las rutas sin escalones.",
+            "en": "Start on Av. Morelos at opening. Ask the ticket office about garden access and step-free paths.",
+            "zh": "开门时从 Morelos 大道进入，先在售票处问清花园开放范围及无台阶走法。"
+          }
+        },
+        {
+          "path": "/nearby/museo-arte-popular-morelos",
+          "min": "30–45",
+          "name": {
+            "es": "Museo Morelense de Arte Popular",
+            "en": "Morelos Folk Art Museum",
+            "zh": "莫雷洛斯民间艺术博物馆"
+          },
+          "detail": {
+            "es": "A media mañana camina 10–15 min hacia Hidalgo. Confirma la entrada y pregunta antes de tomar fotos.",
+            "en": "Midmorning walk 10–15 min towards Hidalgo. Check admission and ask before taking photos.",
+            "zh": "上午稍晚向 Hidalgo 街步行 10–15 分钟，确认入馆要求，拍照前先征得许可。"
+          }
+        },
+        {
+          "path": "/nearby/museo-juan-soriano",
+          "min": "60–75",
+          "name": {
+            "es": "Museo Juan Soriano",
+            "en": "Juan Soriano Museum",
+            "zh": "胡安·索里亚诺博物馆"
+          },
+          "detail": {
+            "es": "Después de comer deja 15–30 min en taxi a Amatitlán. Confirma qué salas y zonas del jardín admiten visitas.",
+            "en": "After lunch allow 15–30 min by taxi to Amatitlán. Check which galleries and garden areas admit visitors.",
+            "zh": "午餐后乘出租车去 Amatitlán，留 15–30 分钟。先确认展厅和雕塑园的开放区域。"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Del mercado al campo",
+        "en": "Market to countryside",
+        "zh": "乡野 · 从集市到山野"
+      },
+      "duration": {
+        "es": "4–5 h",
+        "en": "4–5 hr",
+        "zh": "4–5 小时"
+      },
+      "intro": {
+        "es": "Desde Tepoztlán sal rumbo a Cuernavaca por la tarde. Confirma Dilao y el vehículo de vuelta antes de dejar el pueblo. Reserva 45 min para volver a Tepoztlán.",
+        "en": "Head out of Tepoztlán towards Cuernavaca in the afternoon. Confirm Dilao access and a ride before leaving town. Allow 45 min back to Tepoztlán.",
+        "zh": "下午从特波斯特兰往库埃纳瓦卡方向出镇。先确认雕塑园接待安排和回程车，返回镇上留 45 分钟。"
+      },
+      "stops": [
+        {
+          "path": "/nearby/mercado-municipal-tepoztlan",
+          "min": "40–60",
+          "name": {
+            "es": "Mercado Municipal",
+            "en": "Tepoztlán Market",
+            "zh": "特波斯特兰市场"
+          },
+          "detail": {
+            "es": "Desayuna en el centro sin reserva. Pregunta por el guiso del día y el precio antes de pedir.",
+            "en": "Start downtown with breakfast, no booking needed. Ask about the stew of the day and its price before ordering.",
+            "zh": "早上从镇中心吃起，无需预约。点餐前问问当天的炖菜和价格。"
+          }
+        },
+        {
+          "path": "/nearby/ex-convento-natividad-tepoztlan",
+          "min": "45–60",
+          "name": {
+            "es": "Ex Convento de la Natividad",
+            "en": "Former Convent of the Nativity",
+            "zh": "圣诞修道院旧址"
+          },
+          "detail": {
+            "es": "A media mañana cruza la plaza a pie en 5–10 min. Consulta la entrada con el INAH. El mirador requiere reserva aparte.",
+            "en": "Midmorning cross the square on foot in 5–10 min. Check admission with INAH. The lookout needs a separate reservation.",
+            "zh": "上午稍晚步行穿过广场，留 5–10 分钟。向 INAH 确认入馆安排，登观景台需另行预约。"
+          }
+        },
+        {
+          "path": "/nearby/dilao-campo-escultorico",
+          "min": "60–90",
+          "name": {
+            "es": "Dilao Campo Escultórico",
+            "en": "Dilao Sculpture Field",
+            "zh": "迪劳雕塑园"
+          },
+          "detail": {
+            "es": "Después de comer calcula 20–35 min en coche a Cazahuatla. Confirma precio y horario con el recinto. Con tormenta, quédate en el pueblo.",
+            "en": "After lunch allow 20–35 min by car to Cazahuatla. Confirm rates and hours directly. Stay in town during storms.",
+            "zh": "午后开车前往 Cazahuatla，预留 20–35 分钟。直接向园方确认收费和时段，遇雷雨就留在镇内。"
+          }
+        }
+      ]
+    }
+  ]
+}
